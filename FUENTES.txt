@@ -1,0 +1,11 @@
+Patrimonio de Ceuta: referencias de ambientación (consulta en fases de diseño).
+- Turismo de Ceuta: https://turismodeceuta.com/
+- Portal de patrimonio cultural de Ceuta: https://www.patrimonioculturalceuta.es/
+- La Puerta Califal y la Medina de Sebta son referencias patrimoniales; la
+  representación visual y la historia fantástica de Orfeo son originales.
+Música de fondo original generada para ABYLA; ejemplos educativos de
+textura originales y programados con síntesis de tonos.
+V0.4.0: el entorno de San Amaro es inspiración artística; los personajes,
+enemigos y paisaje son ficción, no una reconstrucción científica del lugar.
+Música ambiental original del cuarto capítulo; ejercicios de timbre
+sintético y gráficas esquemáticas desarrollados para el juego.

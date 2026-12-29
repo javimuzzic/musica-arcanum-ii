@@ -1,0 +1,51 @@
+MUSICA ARCANUM II: ABYLA — EL CANTO DE LOS DOS MARES
+V0.4.0 · EL BOSQUE DE SAN AMARO
+
+INICIO RÁPIDO
+Abre index.html en un navegador moderno. El archivo es autónomo, sin recursos
+externos ni instalación. Para iPhone se recomienda jugar en horizontal.
+GitHub Pages: descomprime el ZIP y sustituye index.html en la raíz del
+repositorio existente, conserva la configuración Pages y espera su despliegue.
+No subas el ZIP sin descomprimir. No borres los datos locales del navegador.
+Antes de actualizar, exporta la copia JSON desde Archivo de Abyla.
+
+NOVEDADES V0.4.0
+- Cuarto capítulo inspirado en el bosque de San Amaro, Ceuta.
+- Arte 16 bits original, nuevo entorno, enemigos de corteza y polillas
+  mágicas, banda sonora propia y secuencia narrativa.
+- Siete cruces principales, ramas frágiles que reaparecen, lianas móviles
+  horizontales, puentes rítmicos, tres rutas secretas y cuatro refugios.
+- Tres sellos: dos comparaciones de timbre y uno de teoría. El Guardián
+  de las Raíces tiene dos fases, ataques anticipados de raíces, caída
+  de proyectiles, ondas y doble eco; 50 páginas al vencer.
+- 48 preguntas nuevas, 164 en total (82 por curso), más 20 patrones rítmicos,
+  9 ejemplos de textura y 12 comparaciones de timbre sintético (mismo tono
+  y duración). Se muestran armónicos de forma esquemática como pista.
+  No son grabaciones de instrumentos reales. Los ejemplos se escuchan o
+  pueden hacerse visualmente. El informe registra ayuda y aciertos.
+- Taller musical sin efectos en el progreso de la aventura. Mapa acumulativo:
+  cuatro capítulos jugables de siete previstos, revisitas, mercado y mejoras
+  RPG de las anteriores versiones.
+- Compresión sin pérdida de las imágenes dentro del HTML autónomo.
+
+CONTROLES
+Flechas o A/D: movimiento · Espacio/W/↑: salto · X/J: disparo de notas.
+E/K: interactuar · C: don de resonancia · P/Esc: pausa · F: pantalla completa.
+En móvil, botones táctiles simultáneos. Ajustes y alternativas visuales
+disponibles: el audio no es obligatorio para resolver los ejercicios.
+
+GUARDADOS
+Conserva el mismo dominio, navegador y clave de almacenamiento local para
+actualizar desde V0.1.0, V0.2.0 y V0.3.0. El progreso, páginas, mejoras e
+informe se mantienen. Desde el mapa puedes viajar entre capítulos
+desbloqueados, manteniendo el refugio, los secretos y los sellos de cada uno.
+Las versiones anteriores a V0.3.0 no registraban por separado los objetos
+y enemigos de capítulos ya abandonados: al revisitar uno de ellos se
+conservan sus sellos, se suprimen las recompensas normales para evitar
+duplicarlas y sus secretos pueden explorarse una vez con el nuevo registro.
+Puede existir un secreto ya contado en el total antiguo que no se identifica
+por ubicación. Las partidas nuevas sí guardan cada capítulo por separado.
+Los datos permanecen localmente en el navegador; no se envían a servidores.
+El escenario de San Amaro es una ambientación fantástica inspirada en
+Ceuta, no una reproducción exacta del parque ni un inventario de especies.
+Siguiente episodio previsto: La fortaleza del Desnarigado (V0.5.0).

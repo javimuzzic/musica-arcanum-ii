@@ -1,0 +1,23 @@
+PASS 164 questions, 82/82 grade counts, 20 unique valid patterns, independent keyboard/pointer input state and pause
+PASS 15 isolated main-route gaps across 3 difficulties, no upgrades
+PASS alternating pulse platforms and elevated secret route physics
+PASS grid rhythm failure/retry/success, repeat prevention and theory gate progress
+PASS 2 boss musical shields, beat-snapped attacks, projectile damage, reward once, marketplace, report, reload, backup and timed rhythm evaluation
+PASS 18 new main-route gaps across 3 difficulties, no upgrades; old 15 also pass
+PASS both new secret routes and reward pickups without double jump
+PASS V0.1.0 migration, chapter transition, 3/4 pulse, three seals, two active boss meters, attacks, unique fragments, restore, replay, workshop exit
+PASS 18 chapter III main-route gaps across 3 difficulties, no upgrades
+PASS all three Sebta secret routes and reward pickups without double jump
+PASS Sebta textures, feedback, RPG prerequisites, refuge heal, map unlocks, completed revisit, per-chapter persistence, legacy migration, unique fragments, two-phase Specter, workshop isolation
+PASS 21 chapter IV main-route gaps across 3 difficulties, no upgrades
+PASS all three San Amaro secret routes and reward pickups without double jump
+PASS timbre exercises, hint and feedback, save migration III→IV, fragile restoration, moving support, two seals and theory, routes and revisits, two-phase Root Guardian, fourth fragment, muted visual workshop, report isolation
+
+Comprobación manual en Chromium de escritorio:
+- apertura de V0.4.0, continuación de un guardado simulado V0.3.0,
+  mercado con 93 páginas y mejoras compradas, entrada a San Amaro;
+- arte visible, pausa, mapa con cuatro capítulos desbloqueables;
+- taller de timbre, botones de escucha, pista armónica, respuesta y feedback.
+No se ha realizado una partida íntegra en un iPhone físico.
+Los saltos se prueban de manera aislada con enemigos desactivados: esto
+valida la viabilidad de las rutas, no la dificultad global del combate.
