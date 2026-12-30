@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="es">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#111a24"><title>ABYLA · El canto de los dos mares · V0.7.0</title><style>
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#111a24"><title>ABYLA · El canto de los dos mares · V0.7.1</title><style>
 :root{color-scheme:dark;--ink:#121e2b;--panel:#192938;--teal:#70dbc8;--gold:#ffda90;--muted:#a9c2c7;--line:#46616a;--vvh:100dvh;--vvw:100vw}
 *{box-sizing:border-box}html,body{margin:0;min-height:100%;background:#0d1520;color:#e5efeb;font-family:ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",monospace;overscroll-behavior:none}body{display:flex;justify-content:center;align-items:flex-start;background:radial-gradient(ellipse at 50% 20%,#263d46 0,#121b28 43%,#0b1320 90%)}button,select,input{font:inherit}button{border:1px solid #6b8a8b;border-bottom-width:3px;background:#233b48;color:#e5f4ef;padding:10px 13px;font-weight:700;cursor:pointer;border-radius:4px;line-height:1.15;-webkit-tap-highlight-color:transparent;touch-action:manipulation}button:hover,button:focus-visible{border-color:var(--gold);background:#37535b;outline:2px solid #ffda9055;outline-offset:1px}button:active{transform:translateY(1px);border-bottom-width:2px}button[disabled]{opacity:.4;cursor:not-allowed}button.primary{background:#9e673b;color:#fff4d5;border-color:#ffc97c;box-shadow:0 2px 0 #533c2a}.subtle{background:#1b2c39}.danger{background:#5b3742;border-color:#ad6668}.small{padding:7px 10px;font-size:12px}.app{width:min(1200px,100%);padding:10px max(10px,env(safe-area-inset-right)) 10px max(10px,env(safe-area-inset-left));padding-top:max(8px,env(safe-area-inset-top));padding-bottom:max(8px,env(safe-area-inset-bottom))}.top{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px}.brand{font-weight:bold;font-size:18px;letter-spacing:1px;color:var(--gold);white-space:nowrap}.brand small{font-size:10px;color:var(--muted);letter-spacing:0}.toolbar{display:flex;gap:5px}.screen{position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;border:3px solid #587b80;outline:1px solid #b98f54;background:#152532;box-shadow:0 12px 30px #04091499;isolation:isolate}canvas{display:block;width:100%;height:100%;image-rendering:auto;touch-action:none}.overlay{position:absolute;inset:0;display:grid;place-items:center;padding:clamp(8px,2vw,24px);background:#0913229c;z-index:3;overflow:hidden}.overlay[hidden]{display:none!important}.panel{display:flex;flex-direction:column;max-height:100%;width:min(100%,660px);background:linear-gradient(145deg,#172b36f7,#121e2dfb);border:1px solid #8dac9d;box-shadow:0 0 0 3px #152c39,0 0 0 5px #a9875d,0 12px 35px #06141b9e;padding:clamp(10px,2.2vw,25px);overflow:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;touch-action:pan-y}.panel h1,.panel h2,.panel h3{margin:0;color:var(--gold);line-height:1.12}.panel p{font-size:14px;line-height:1.5;margin:8px 0}.eyebrow{font-size:11px;color:#8ce4d0;letter-spacing:2px;text-transform:uppercase;font-weight:700}.heroTitle{text-align:center}.heroTitle h1{font-family:Georgia,serif;font-size:clamp(34px,6.6vw,82px);letter-spacing:.11em;color:#ffe4a0;text-shadow:0 3px #694d3e,0 5px #152a3a;margin:5px 0 1px}.subtitle{font-size:clamp(13px,2.5vw,25px);color:#e2d5a5;letter-spacing:.1em}.motto{font-size:12px;color:#a8d7ce;margin:10px 0 14px}.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.meta{display:flex;gap:10px;margin:12px 0 7px}.meta label{display:flex;flex:1;min-width:0;flex-direction:column;font-size:11px;color:#94d4c6;gap:3px;letter-spacing:.05em}select,input[type=range]{width:100%;min-width:0}select{color:white;background:#203d49;border:1px solid #72938f;border-radius:3px;padding:8px;font-size:13px}.panelHeader{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:12px}.panelHeader h2{font-size:clamp(18px,3vw,30px)}.content{overflow:auto;touch-action:pan-y}.hint{color:var(--muted);font-size:12px;line-height:1.5}.status{min-height:1.2em;color:var(--teal);font-size:13px;line-height:1.4;margin-top:8px}.status.bad{color:#ffb198}.info{background:#0b1c28;border:1px solid #415d67;padding:10px;margin:8px 0}.controls{display:flex;justify-content:space-between;align-items:center;gap:6px;margin-top:9px;user-select:none;-webkit-user-select:none;touch-action:none}.keygroup{display:flex;gap:6px;align-items:center}.key{min-width:clamp(46px,8vw,82px);height:clamp(43px,8vw,67px);font-size:clamp(15px,2vw,23px);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:4px;touch-action:none;user-select:none;-webkit-user-select:none;border:1px solid #789591;border-bottom:3px solid #19252f;background:#263f4a;color:#caede3}.key span{font-size:9px;color:#c5d6cd;letter-spacing:.02em}.key.action{color:#eeda97}.key.held{background:#987043;border-color:#ffd78f;transform:translateY(2px);color:white}.footer{display:flex;justify-content:space-between;gap:6px;font-size:11px;line-height:1.4;color:#a2b9bc;margin-top:6px}.storyPanel{align-self:end;width:100%;max-width:680px;background:#0e2230ec;padding:16px 21px}.storyPanel p{font-size:clamp(12px,2vw,17px)}.storyPanel button{align-self:end}.storyTag{color:#92d9cc;font-size:12px;letter-spacing:1px}.storyName{font-size:22px;color:var(--gold);margin:5px 0}.option{display:block;text-align:left;width:100%;margin-bottom:6px;padding:10px}.option.correct{background:#275d43;border-color:#91e4aa}.option.wrong{background:#713d41;border-color:#efa3a3}.beats{display:flex;gap:5px;align-items:center;justify-content:center;margin:10px 0}.beat{border:2px solid #577b7f;flex:1;min-width:0;height:40px;display:grid;place-items:center;background:#122834;color:#82b5b5;border-radius:3px;font-size:15px}.beat.active{color:#172126;background:#ffe0a2;border-color:#fff1b1}.beat.hit{border-color:#63e7cc;box-shadow:inset 0 0 0 2px #4cc7ae}.beat.accent{border-color:#cb9953}.cells{display:grid;grid-template-columns:repeat(8,1fr);gap:4px;margin:8px 0}.cells button{min-width:0;height:38px;padding:3px;color:#98afa9}.cells button.on{background:#a66b3c;color:#fff5cb;border-color:#f7d48e}.rhythmTap{font-size:20px;min-height:46px;width:100%;margin:4px 0}.shopRow{display:grid;grid-template-columns:1fr auto;align-items:center;gap:8px;background:#102533;border:1px solid #44676d;padding:9px;margin:6px 0}.shopRow h3{font-size:15px}.shopRow p{margin:4px 0;font-size:12px}.statgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:7px}.stat{padding:10px;background:#102632;border:1px solid #45656a;font-size:11px;color:#9cc0bc}.stat strong{font-size:22px;color:#f8d999;display:block;margin:4px 0}.storyPanel .actions,.actions{display:flex;gap:7px;flex-wrap:wrap;margin-top:8px;justify-content:flex-end}.progress{height:5px;margin-top:6px;background:#182b36;border:1px solid #527a7f}.progress>div{height:100%;background:#f9c975;width:0%}html.playing,html.playing body,html.playing .app{overflow:hidden;touch-action:none;overscroll-behavior:none}html.playing .key{touch-action:none}html.immersive{overflow:hidden;height:var(--vvh)}html.immersive body{height:var(--vvh);overflow:hidden}html.immersive .app,.app:fullscreen{height:var(--vvh);width:var(--vvw);max-width:100%;max-height:100%;display:flex;flex-direction:column;justify-content:center;margin:auto;background:#0e1821;padding:5px max(5px,env(safe-area-inset-right)) max(5px,env(safe-area-inset-bottom)) max(5px,env(safe-area-inset-left))}.app:fullscreen .screen,html.immersive .screen{width:min(100%,calc((var(--vvh) - 102px) * 16 / 9));margin:auto;flex-shrink:0}.app:fullscreen .controls,html.immersive .controls{width:min(100%,calc((var(--vvh) - 102px) * 16 / 9));margin:6px auto}.app:fullscreen .footer,html.immersive .footer,.app:fullscreen .progress,html.immersive .progress{display:none}.app:fullscreen .top,html.immersive .top{width:min(100%,calc((var(--vvh) - 102px) * 16 / 9));margin:0 auto 5px}.app:fullscreen .key,html.immersive .key{height:42px}
 @media(max-width:680px){.brand{font-size:12px}.brand small{font-size:8px}.toolbar button{font-size:9px;padding:6px 7px}.top{gap:4px}.overlay{padding:7px}.panel{padding:10px;box-shadow:0 0 0 2px #152c39,0 0 0 3px #a9875d}.panel p{font-size:12px}.panel button{padding:8px;font-size:12px}.heroTitle h1{font-size:34px}.motto{display:none}.meta{margin:6px 0}.meta label{font-size:9px}select{font-size:11px;padding:4px}.subtitle{font-size:13px}.keygroup{gap:4px}.controls{margin-top:5px}.key{min-width:47px;height:45px}.footer{font-size:9px}.screen{border-width:2px}.storyPanel{padding:8px}.storyName{font-size:17px}.panelHeader{margin-bottom:5px}.beats{margin:5px 0}.beat{height:27px}.cells button{height:28px}.rhythmTap{min-height:35px}.stat{padding:6px}.stat strong{font-size:17px}}
@@ -41,15 +41,21 @@ button.primary{background:linear-gradient(#cba46d,#906036 55%,#6e442a);border-co
 .endingTitle{font:700 clamp(1.65rem,4vw,2.7rem) Georgia,serif;color:#f5d79d;margin:.2rem 0 .5rem}
 .endingPanel blockquote{margin:.65rem 0;color:#b9e3da;font-style:italic;line-height:1.35}
 .endingPanel .stat{text-align:left}.endingPanel .statgrid{margin:10px 0}
+</style><style>
+/* Bluetooth controller focus, visible only when using a gamepad. */
+.pad-focus{outline:3px solid #fff2a1!important;outline-offset:2px!important;box-shadow:0 0 0 5px #0e171c,0 0 14px #ffe2a975!important;}
+#gamepadStatus{font-size:10px;line-height:1.35;color:#e3c991;margin:6px 0 2px;text-align:center}
+.pad-confirm{position:fixed;inset:0;z-index:9999;display:flex;align-items:center;justify-content:center;padding:14px;background:#090e18ed}
+.pad-confirm .panel{max-width:460px;width:100%;text-align:center;max-height:90vh;overflow:auto}
 </style></head>
 <body><main id="app" class="app">
-<header class="top"><div class="brand">ABYLA <small>V0.7.0 · MUSICA ARCANUM II</small></div><div class="toolbar"><button id="sound" class="small" aria-pressed="true">SONIDO: SÍ</button><button id="pause" class="small" disabled aria-label="Pausar partida">PAUSA</button><button id="full" class="small" aria-pressed="false">⛶ PANTALLA COMPLETA</button></div></header>
+<header class="top"><div class="brand">ABYLA <small>V0.7.1 · MUSICA ARCANUM II</small></div><div class="toolbar"><button id="sound" class="small" aria-pressed="true">SONIDO: SÍ</button><button id="pause" class="small" disabled aria-label="Pausar partida">PAUSA</button><button id="full" class="small" aria-pressed="false">⛶ PANTALLA COMPLETA</button></div></header>
 <div class="screen" id="screen"><canvas width="1280" height="720" id="game" role="img" aria-label="ABYLA: Orfeo en la costa de Ceuta"></canvas>
-<section id="menu" class="overlay"><div class="panel heroTitle"><div class="eyebrow">MUSICA ARCANUM II</div><h1>ABYLA</h1><div class="subtitle">EL CANTO DE LOS DOS MARES</div><div class="motto">La Almadraba · Las Murallas · Sebta · San Amaro · Desnarigado · Hércules · Los Dos Mares</div><div class="meta"><label>CONTENIDO<select id="grade"><option value="1">1.º ESO · Sonido y ritmo</option><option value="2">2.º ESO · Aplicación</option><option value="mix">Mixto · Todos los contenidos</option></select></label><label>DIFICULTAD<select id="difficulty"><option value="easy">Aprendiz</option><option value="normal" selected>Arcade</option><option value="hard">Recreativa</option></select></label></div><div class="grid2"><button class="primary" id="start">NUEVA AVENTURA</button><button id="continue" disabled>CONTINUAR</button><button id="guide">GUÍA DE JUEGO</button><button id="archive">ARCHIVO DE ABYLA</button><button id="practice">TALLER MUSICAL</button><button id="menuMap" disabled>MAPA DE ABYLA</button><button id="options">AJUSTES</button></div><div class="status" id="menuStatus"></div></div></section>
+<section id="menu" class="overlay"><div class="panel heroTitle"><div class="eyebrow">MUSICA ARCANUM II</div><h1>ABYLA</h1><div class="subtitle">EL CANTO DE LOS DOS MARES</div><div class="motto">La Almadraba · Las Murallas · Sebta · San Amaro · Desnarigado · Hércules · Los Dos Mares</div><div class="meta"><label>CONTENIDO<select id="grade"><option value="1">1.º ESO · Sonido y ritmo</option><option value="2">2.º ESO · Aplicación</option><option value="mix">Mixto · Todos los contenidos</option></select></label><label>DIFICULTAD<select id="difficulty"><option value="easy">Aprendiz</option><option value="normal" selected>Arcade</option><option value="hard">Recreativa</option></select></label></div><div class="grid2"><button class="primary" id="start">NUEVA AVENTURA</button><button id="continue" disabled>CONTINUAR</button><button id="guide">GUÍA DE JUEGO</button><button id="archive">ARCHIVO DE ABYLA</button><button id="practice">TALLER MUSICAL</button><button id="menuMap" disabled>MAPA DE ABYLA</button><button id="options">AJUSTES</button></div><p id="gamepadStatus" role="status" aria-live="polite">Mando Bluetooth: conéctalo y pulsa un botón.</p><div class="status" id="menuStatus"></div></div></section>
 <section id="story" class="overlay" hidden><div class="panel storyPanel"><div class="storyTag" id="storyTag"></div><div class="storyName" id="storyName"></div><p id="storyText"></p><div class="actions"><button id="skipStory" class="subtle">OMITIR</button><button id="storyNext" class="primary">CONTINUAR ›</button></div></div></section>
 <section id="chapterIntro" class="overlay" hidden><div class="panel storyPanel"><div class="storyTag" id="chapterIntroTag">CAPÍTULO II · LAS MURALLAS DEL ECO</div><div class="storyName" id="chapterIntroName">El latido de la fortaleza</div><p id="chapterIntroBody">Al caer la noche, Orfeo llega al foso de las Murallas Reales. Las caballas surcan el agua siguiendo un nuevo latido: uno, dos, tres. Eurídice canta desde la piedra: «Los puentes obedecen al compás. El Guardián de Bronce custodia nuestro segundo fragmento. Aprende sus acentos y rompe el hechizo».</p><div class="actions"><button id="chapterBegin" class="primary">CRUZAR LAS MURALLAS</button></div></div></section>
 <section id="pausePanel" class="overlay" hidden><div class="panel"><div class="panelHeader"><h2>Descanso de Orfeo</h2><button class="primary" id="resume">REANUDAR</button></div><p>El pulso y la aventura están en pausa.</p><div class="grid2"><button id="pauseGuide">GUÍA</button><button id="pauseMap">MAPA DE ABYLA</button><button id="pauseOptions">AJUSTES</button><button id="pauseReport">INFORME MUSICAL</button><button id="pauseMenu">GUARDAR Y SALIR</button></div></div></section>
-<section id="guidePanel" class="overlay" hidden><div class="panel"><div class="panelHeader"><h2>Guía de la aventura</h2><button id="backGuide">VOLVER</button></div><p>Recupera los siete fragmentos de la Partitura Primigenia. La lira devuelve el pulso a Abyla.</p><div class="info"><strong>CONTROLES</strong><p>← / → o A / D: mover · ↑, W o espacio: saltar · X o J: nota · E o K: interactuar · C: don de resonancia · P / Esc: pausa · F: pantalla completa.</p><p>Mantén salto para ganar altura; suéltalo pronto para un salto corto. En móvil, combina los botones táctiles. La barra del pulso marca los cuatro tiempos de 4/4 (el primero se acentúa). Las plataformas de marea aparecen en pares de tiempos. En las Murallas, el pulso es 3/4 y cada puente indica en qué tiempos es sólido. Sus contornos anuncian el cambio.</p></div><p><strong>Música:</strong> las compuertas se abren mediante retos de ritmo, texturas, timbres, intervalos, tríadas, forma, contraste o preguntas aplicadas. El Señor del Silencio tiene tres escudos musicales. Cada fallo tiene explicación y permite reintentar. Las alternativas sin tiempo están disponibles.</p><p><strong>Combate:</strong> dispara notas. El don C consume resonancia y devuelve al enemigo un eco de área. Los escudos absorben impactos. Las páginas de partitura sirven para comprar mejoras. Encuentra la ruta elevada y el cofre de la pavana.</p><p><strong>Leviatán:</strong> anticipa sus ataques con las señales del pulso. Resuelve la barrera rítmica de cada fase para poder dañarle.</p><p><strong>Guardián de Bronce:</strong> utiliza las protecciones de 2/4 y 3/4. Anticipa el golpe del martillo saltando, y sal de las marcas de campanas antes del acento.</p><p><strong>Medina Sebta:</strong> distingue monodia, melodía acompañada y polifonía. Observa las líneas de sonido o escúchalas. Sus plataformas de eco alternan entre los tiempos indicados. El Espectro de las Mil Melodías exige resolver sus dos barreras de textura; esquiva ondas, esferas y ecos cruzados.</p><p><strong>San Amaro:</strong> los sellos de timbre exigen comparar una referencia con tres sonidos de igual altura y duración, generados con ondas sintéticas. Puedes mostrar los armónicos como apoyo visual. Los sellos de teoría preguntan por instrumentos, cualidades y acústica. Salta antes de que cedan las ramas frágiles; las lianas se balancean y las ramas reaparecen. El Guardián de las Raíces ataca con raíces, esporas y ecos. Sigue las señales previas a cada ataque.</p><p><strong>El Desnarigado:</strong> identifica intervalos melódicos (distancia en semitonos) y tríadas mayores, menores y disminuidas. Escucha las notas o utiliza la rejilla visual de semitonos. Los puentes dobles alternan sus tiempos; las plataformas elevadoras suben y bajan. El Custodio de la Discordancia exige resolver un intervalo en la primera fase y una tríada en la segunda. Anticipa las señales de su diapasón y evita las tres marcas de caída.</p><p><strong>Mapa:</strong> viaja a refugios ya abiertos. En las revisitas de capítulos completados se guardan secretos y puertas; no necesitas luchar otra vez contra su guardián. Puedes repetir el desafío desde el mercado. Las mejoras avanzadas requieren adquirir antes la mejora base.</p><p><strong>Guardados:</strong> se guardan automáticamente los refugios y los desbloqueos. Al retomar, vuelves al último refugio; tus intentos musicales se conservan. Puedes exportar una copia en Archivo de Abyla.</p></div></section>
+<section id="guidePanel" class="overlay" hidden><div class="panel"><div class="panelHeader"><h2>Guía de la aventura</h2><button id="backGuide">VOLVER</button></div><p>Recupera los siete fragmentos de la Partitura Primigenia. La lira devuelve el pulso a Abyla.</p><div class="info"><strong>CONTROLES</strong><p>← / → o A / D: mover · ↑, W o espacio: saltar · X o J: nota · E o K: interactuar · C: don de resonancia · P / Esc: pausa · F: pantalla completa.</p><p>Mantén salto para ganar altura; suéltalo pronto para un salto corto. En móvil, combina los botones táctiles. La barra del pulso marca los cuatro tiempos de 4/4 (el primero se acentúa). Las plataformas de marea aparecen en pares de tiempos. En las Murallas, el pulso es 3/4 y cada puente indica en qué tiempos es sólido. Sus contornos anuncian el cambio.</p></div><h3>Mando Bluetooth · MFi</h3><p>En el iPhone o iPad, enlaza el mando en Ajustes › Bluetooth. Abre el juego en Safari y pulsa un botón del mando para detectarlo. Usa la cruceta o el stick izquierdo para moverte y navegar. A / ✕: salto o aceptar; X / □, R1 o R2: disparar; B / ○: interactuar o volver; Y / △: don; START / Options: pausa o reanudar; SELECT / Share: pantalla completa si el navegador lo permite. En los menús, A cambia la opción del selector, izquierda/derecha ajusta su valor; L1/R1 o stick derecho desplazan los paneles. En los retos rítmicos temporizados pulsa A o X en cada ataque. Si el sonido no se activa, toca una vez la pantalla. Los controles táctiles y el teclado siguen disponibles.</p><p><strong>Música:</strong> las compuertas se abren mediante retos de ritmo, texturas, timbres, intervalos, tríadas, forma, contraste o preguntas aplicadas. El Señor del Silencio tiene tres escudos musicales. Cada fallo tiene explicación y permite reintentar. Las alternativas sin tiempo están disponibles.</p><p><strong>Combate:</strong> dispara notas. El don C consume resonancia y devuelve al enemigo un eco de área. Los escudos absorben impactos. Las páginas de partitura sirven para comprar mejoras. Encuentra la ruta elevada y el cofre de la pavana.</p><p><strong>Leviatán:</strong> anticipa sus ataques con las señales del pulso. Resuelve la barrera rítmica de cada fase para poder dañarle.</p><p><strong>Guardián de Bronce:</strong> utiliza las protecciones de 2/4 y 3/4. Anticipa el golpe del martillo saltando, y sal de las marcas de campanas antes del acento.</p><p><strong>Medina Sebta:</strong> distingue monodia, melodía acompañada y polifonía. Observa las líneas de sonido o escúchalas. Sus plataformas de eco alternan entre los tiempos indicados. El Espectro de las Mil Melodías exige resolver sus dos barreras de textura; esquiva ondas, esferas y ecos cruzados.</p><p><strong>San Amaro:</strong> los sellos de timbre exigen comparar una referencia con tres sonidos de igual altura y duración, generados con ondas sintéticas. Puedes mostrar los armónicos como apoyo visual. Los sellos de teoría preguntan por instrumentos, cualidades y acústica. Salta antes de que cedan las ramas frágiles; las lianas se balancean y las ramas reaparecen. El Guardián de las Raíces ataca con raíces, esporas y ecos. Sigue las señales previas a cada ataque.</p><p><strong>El Desnarigado:</strong> identifica intervalos melódicos (distancia en semitonos) y tríadas mayores, menores y disminuidas. Escucha las notas o utiliza la rejilla visual de semitonos. Los puentes dobles alternan sus tiempos; las plataformas elevadoras suben y bajan. El Custodio de la Discordancia exige resolver un intervalo en la primera fase y una tríada en la segunda. Anticipa las señales de su diapasón y evita las tres marcas de caída.</p><p><strong>Mapa:</strong> viaja a refugios ya abiertos. En las revisitas de capítulos completados se guardan secretos y puertas; no necesitas luchar otra vez contra su guardián. Puedes repetir el desafío desde el mercado. Las mejoras avanzadas requieren adquirir antes la mejora base.</p><p><strong>Guardados:</strong> se guardan automáticamente los refugios y los desbloqueos. Al retomar, vuelves al último refugio; tus intentos musicales se conservan. Puedes exportar una copia en Archivo de Abyla.</p></div></section>
 <section id="settingsPanel" class="overlay" hidden><div class="panel"><div class="panelHeader"><h2>Ajustes</h2><button id="backSettings">VOLVER</button></div><div class="grid2"><button id="musicToggle">MÚSICA DE FONDO: SÍ</button><button id="fxToggle">EFECTOS: SÍ</button><button id="pulseToggle">PULSO AUDIBLE: SÍ</button><button id="assistToggle">AYUDAS VISUALES: SÍ</button></div><p>Compensación de latencia táctil/sonora (solo el reto de pulsar a tiempo). Ajusta si tus aciertos parecen adelantados o retrasados:</p><input type="range" id="latency" min="-150" max="150" step="10" value="0" aria-label="Compensación de latencia"><p id="latencyText">0 ms</p><p class="hint">La alternativa de reconstruir el ritmo no utiliza temporizador. Las plataformas mantienen señales visuales aunque silencies el juego.</p></div></section>
 <section id="quizPanel" class="overlay" hidden><div class="panel"><div class="panelHeader"><div><div class="eyebrow" id="quizTag">SELLO DE RESONANCIA</div><h2 id="quizPrompt">Pregunta musical</h2></div></div><div id="quizOptions"></div><div class="status" id="quizStatus" role="status"></div><div class="actions"><button id="quizBack" hidden>VOLVER AL TALLER</button><button id="quizHint">PISTA</button><button id="quizNext" class="primary" hidden>CONTINUAR</button></div></div></section>
 <section id="rhythmPanel" class="overlay" hidden><div class="panel"><div class="eyebrow" id="rhythmTag">COMPÁS VIVO · RETO RÍTMICO</div><div class="panelHeader"><h2 id="rhythmTitle">Reconstruye el patrón</h2></div><p id="rhythmInstruction"></p><div id="previewBeats" class="beats" aria-label="Subdivisiones del compás"></div><div class="grid2"><button id="listen">ESCUCHAR / VER</button><button id="modeRhythm">MODO: SIN TIEMPO</button></div><div id="buildRhythm"><p class="hint">Marca las subdivisiones en las que empieza cada sonido. Los espacios restantes son silencio o prolongación.</p><div id="rhythmCells" class="cells"></div><button id="checkRhythm" class="primary">COMPROBAR PATRÓN</button></div><div id="timedRhythm" hidden><p id="timedLabel" class="hint">Pulsa comenzar; escucha/verás dos pulsos de cuenta previa. Luego toca al ritmo.</p><div class="grid2"><button id="startTimed">COMENZAR</button><button id="tap" class="rhythmTap" disabled>✦ PULSAR</button></div></div><div id="rhythmStatus" class="status" role="status"></div><div class="actions"><button id="rhythmBack" hidden>VOLVER AL TALLER</button><button id="rhythmHint">PISTA</button><button id="rhythmNext" class="primary" hidden>CONTINUAR</button></div></div></section>
@@ -70,7 +76,7 @@ button.primary{background:linear-gradient(#cba46d,#906036 55%,#6e442a);border-co
 <section id="marketPanel" class="overlay" hidden><div class="panel"><div class="eyebrow" id="marketTag">CAPÍTULO I · COMPLETADO</div><div class="panelHeader"><h2 id="marketTitle">El refugio de la Almadraba</h2><button id="marketReport">INFORME</button></div><p id="marketStory"></p><div class="info" id="marketPages"></div><div id="shop"></div><div class="actions"><button id="nextChapter" class="primary">CONTINUAR A LAS MURALLAS</button><button id="replay">REPETIR CAPÍTULO CON MEJORAS</button><button id="marketMap">MAPA DE ABYLA</button><button id="marketMenu" class="primary">GUARDAR Y MENÚ</button></div><p class="hint" id="marketHint"></p></div></section>
 </div><div class="progress"><div id="progressBar"></div></div>
 <nav class="controls" aria-label="Controles táctiles"><div class="keygroup"><button class="key" data-key="left" aria-label="Izquierda">◀<span>IZQ.</span></button><button class="key" data-key="right" aria-label="Derecha">▶<span>DER.</span></button></div><div class="keygroup"><button class="key" data-key="power" aria-label="Don de resonancia">✧<span>DON</span></button><button class="key action" data-key="action" aria-label="Interactuar">E<span>ACCIÓN</span></button><button class="key action" data-key="jump" aria-label="Saltar">▲<span>SALTO</span></button><button class="key action" data-key="shoot" aria-label="Disparar notas">♫<span>NOTA</span></button></div></nav>
-<footer class="footer"><span>← → mover · espacio saltar · X disparar · E interactuar · C don</span><span id="footStatus">V0.7.0 · Siete capítulos</span></footer>
+<footer class="footer"><span>← → mover · espacio saltar · X disparar · E interactuar · C don</span><span id="footStatus">V0.7.1 · Siete capítulos</span></footer>
 </main><script>
 // ABYLA: 36 unique curriculum prompts, stable separate IDs, 8 original rhythm patterns.
 // [grade,topic,prompt,choices,correct,explanation,hint]
@@ -161,7 +167,7 @@ const clamp=(v,l,h)=>Math.max(l,Math.min(v,h)),rand=(a,b)=>a+Math.random()*(b-a)
 const number=(n,min,max,def=0)=>Number.isFinite(n)?clamp(Math.floor(n),min,max):def, uniq=a=>[...new Set(a)];
 const defaultPrefs={sound:true,music:true,fx:true,pulse:true,assist:true,latency:0};
 let prefs={...defaultPrefs},mode="menu",overlayBack="menu",reportBack="pausePanel",worldTime=0,tick=0,cam=0,player=null,state=null,ground=[],platforms=[],enemies=[],pickups=[],gates=[],shots=[],hazards=[],particles=[],boss=null,beatIndex=-1,acc=0,last=performance.now(),storyPos=0,notice="",noticeTime=0,context=null,currentQ=null,answerLocked=false,questionHint=false,workshop=false,practiceUsed=[],practiceRhythm=0,saveError=false,backupPending=null;
-let memorySave=null,memoryDirty=false;const keyboard=new Set(),pointers=new Map(),input={left:false,right:false,jump:false,shoot:false,action:false,power:false},prev={jump:false,action:false,power:false};
+let memorySave=null,memoryDirty=false;const keyboard=new Set(),pointers=new Map(),padHeld=new Set();let padResetSerial=0;const input={left:false,right:false,jump:false,shoot:false,action:false,power:false},prev={jump:false,action:false,power:false};
 const rhythm={pattern:null,selected:new Set(),timed:false,phase:"idle",start:0,hits:[],hint:false,done:false,showUntil:0,expected:[],previewIndex:-1};
 const BEAT_MS=BEAT*1000,SUB=BEAT_MS/2;
 let audioCtx=null,voices=new Set(),music=null,musicPlaying=false,lastPulse=-1;
@@ -208,10 +214,10 @@ function persist(){if(!state)return;state.elapsed=Math.round(worldTime*1000+elap
  state.journeys ||= {};state.journeys[state.chapter]=captureJourney(state);const copy=normalizeSave(state);if(!copy)return;memorySave=copy;try{localStorage.setItem(SAVE,JSON.stringify(copy));memoryDirty=false;saveError=false}catch{memoryDirty=true;saveError=true}}
 function restore(n){state=normalizeSave(n);if(!state)return false;elapsedBase=state.elapsed;if(state.phase==="market"){initStage();showMarket();return true}initStage();show("play");announce("Refugio recuperado");return true}
 let elapsedBase=0;
-function show(id){cancelLesson();clearInput();rhythm.phase="idle";mode=id;document.querySelectorAll(".overlay").forEach(e=>e.hidden=e.id!==id);document.documentElement.classList.toggle("playing",id==="play");$("pause").disabled=!["play","pausePanel"].includes(id);$("pause").textContent=id==="pausePanel"?"REANUDAR":"PAUSA";$("pause").setAttribute("aria-label",id==="pausePanel"?"Reanudar partida":"Pausar partida");acc=0;last=performance.now();$("footStatus").textContent="V0.7.0 · "+(state&&id!=="menu"?chapter().name:"Siete capítulos");syncMusic();if(id==="menu"){const old=readSave();$("continue").disabled=!old;$("menuMap").disabled=!old;$("menuStatus").textContent=saveError?"Guardado no persistente: exporta una copia.":old?("Cap. "+chapter(old.chapter).roman+" · "+chapter(old.chapter).name+(old.phase==="market"?(old.chapter===7?" · Aventura completada":" · Mercado disponible"):" · Refugio guardado")):"";}document.querySelector("#"+id+" .panel")?.scrollTo?.(0,0);}
+function show(id){cancelLesson();clearInput();rhythm.phase="idle";mode=id;document.querySelectorAll(".overlay").forEach(e=>e.hidden=e.id!==id);document.documentElement.classList.toggle("playing",id==="play");$("pause").disabled=!["play","pausePanel"].includes(id);$("pause").textContent=id==="pausePanel"?"REANUDAR":"PAUSA";$("pause").setAttribute("aria-label",id==="pausePanel"?"Reanudar partida":"Pausar partida");acc=0;last=performance.now();$("footStatus").textContent="V0.7.1 · "+(state&&id!=="menu"?chapter().name:"Siete capítulos");syncMusic();if(id==="menu"){const old=readSave();$("continue").disabled=!old;$("menuMap").disabled=!old;$("menuStatus").textContent=saveError?"Guardado no persistente: exporta una copia.":old?("Cap. "+chapter(old.chapter).roman+" · "+chapter(old.chapter).name+(old.phase==="market"?(old.chapter===7?" · Aventura completada":" · Mercado disponible"):" · Refugio guardado")):"";}document.querySelector("#"+id+" .panel")?.scrollTo?.(0,0);}
 function goMenu(){if(state&&mode!=="menu"&&!workshop)persist();workshop=false;show("menu");}
 function pause(){if(mode==="play"){persist();show("pausePanel")}else if(mode==="pausePanel"){show("play")}}
-function beginNew(){if(readSave()&&!confirm("¿Empezar una nueva aventura? Sustituirá el guardado de ABYLA. Puedes exportar una copia antes en Archivo."))return;initAudio();state=initialState($("grade").value,$("difficulty").value);elapsedBase=0;worldTime=0;player=null;storyPos=0;storyStep();}
+function beginNew(padConfirmed=false){if(readSave()&&padConfirmed!==true&&!confirm("¿Empezar una nueva aventura? Sustituirá el guardado de ABYLA. Puedes exportar una copia antes en Archivo."))return;initAudio();state=initialState($("grade").value,$("difficulty").value);elapsedBase=0;worldTime=0;player=null;storyPos=0;storyStep();}
 function storyStep(){show("story");const s=STORY[storyPos];$("storyTag").textContent=s.tag;$("storyName").textContent=s.name;$("storyText").textContent=s.body;$("storyNext").textContent=storyPos===STORY.length-1?"COMENZAR AVENTURA ›":"CONTINUAR ›";}
 function startStage(){initStage();persist();show("play");announce(state.revisiting?"REVISITA · explora y vuelve desde el mapa":state.chapter===7?"UMBRAL · reúne la Partitura Primigenia":state.chapter===6?"HÉRCULES · repetición, contraste y retorno":state.chapter===5?"DESNARIGADO · el poder de la consonancia":state.chapter===4?"SAN AMARO · escucha el color de los sonidos":state.chapter===3?"MEDINA SEBTA · escucha las líneas de la música":state.chapter===2?"PUENTE DE LOS ECOS · ahora el mundo late en 3/4":"Encuentra a la pavana · avanza por la costa",4);}
 function announce(s,t=3){notice=s;noticeTime=t;}
@@ -375,8 +381,8 @@ function populateSummit(prefix,walkers,flyers,shields){
 }
 
 function saveRefuge(x){if(state.checkpoint>=x)return;state.checkpoint=x;player.life=Math.min(DIFF[state.diff].life,Math.max(player.life,DIFF[state.diff].life-(state.upgrades.mantle?0:1)));player.shield=Math.max(player.shield,DIFF[state.diff].shield+state.upgrades.shield);persist();announce("REFUGIO · Progreso guardado");fx("coin")}
-function clearInput(){keyboard.clear();pointers.clear();Object.keys(input).forEach(k=>input[k]=false);Object.keys(prev).forEach(k=>prev[k]=false);if(player){player.buffer=0;player.coyote=0}document.querySelectorAll(".key").forEach(e=>e.classList.remove("held"));}
-function refreshInput(){for(const k of Object.keys(input)){input[k]=[...keyboard].some(key=>keyMap[key]===k)||[...pointers.values()].includes(k)}document.querySelectorAll(".key").forEach(e=>e.classList.toggle("held",input[e.dataset.key]));}
+function clearInput(){keyboard.clear();pointers.clear();padHeld.clear();padResetSerial++;Object.keys(input).forEach(k=>input[k]=false);Object.keys(prev).forEach(k=>prev[k]=false);if(player){player.buffer=0;player.coyote=0}document.querySelectorAll(".key").forEach(e=>e.classList.remove("held"));}
+function refreshInput(){for(const k of Object.keys(input)){input[k]=[...keyboard].some(key=>keyMap[key]===k)||[...pointers.values()].includes(k)||padHeld.has(k)}document.querySelectorAll(".key").forEach(e=>e.classList.toggle("held",input[e.dataset.key]));}
 function beat(){return Math.floor(worldTime/BEAT);}
 function pulseSolid(p){return (!p.requires||state.gates.includes(p.requires))&&(p.kind!=="pulse"||(p.beats?p.beats.includes(beat()%(p.cycle||3)):Math.floor((beat()%4)/2)===p.phase));}
 function syncPlatforms(){let b=beat();for(const p of platforms){const oldX=p.x,oldY=p.y;p.x=p.bx+(p.kind==="swing"?Math.sin(worldTime*1.4+p.bx*.01)*p.amp:0);p.y=p.by+(p.kind==="float"?Math.sin(worldTime*1.65+p.bx*.01)*p.amp:0);
@@ -701,7 +707,7 @@ function draw(){
   hud();if(noticeTime>0&&notice){c.font="bold 11px monospace";const len=Math.min(620,c.measureText(notice).width+18);rect((W-len)/2,88,len,23,"#10252de7");rect((W-len)/2,110,len,1,"#d8b27a");txt(notice,W/2,94,"#fff0c0",11,"center");}
  }
 }
-let lastRender=-Infinity,lastRenderMode=null;function loop(t){let dt=clamp((t-last)/1000,0,.1);last=t;if(document.hidden){acc=0;requestAnimationFrame(loop);return;}let count=0;if(mode==="play"){acc+=dt;while(acc>=DT&&mode==="play"){acc-=DT;step();count++;}}else acc=0;rhythmTick(t);if(count>0||mode!==lastRenderMode||((mode==="menu"||mode==="story"||mode==="rhythmPanel")&&t-lastRender>=1000/30)){draw();lastRender=t;lastRenderMode=mode;}requestAnimationFrame(loop);}
+let lastRender=-Infinity,lastRenderMode=null;function loop(t){gamepadSupport.poll(t);let dt=clamp((t-last)/1000,0,.1);last=t;if(document.hidden){acc=0;requestAnimationFrame(loop);return;}let count=0;if(mode==="play"){acc+=dt;while(acc>=DT&&mode==="play"){acc-=DT;step();count++;}}else acc=0;rhythmTick(t);if(count>0||mode!==lastRenderMode||((mode==="menu"||mode==="story"||mode==="rhythmPanel")&&t-lastRender>=1000/30)){draw();lastRender=t;lastRenderMode=mode;}requestAnimationFrame(loop);}
 const keyMap={ArrowLeft:"left",a:"left",A:"left",ArrowRight:"right",d:"right",D:"right",ArrowUp:"jump",w:"jump",W:"jump"," ":"jump",x:"shoot",X:"shoot",j:"shoot",J:"shoot",e:"action",E:"action",k:"action",K:"action",c:"power",C:"power"};
 function onKey(e){if(e.type==="keydown"){
  if(e.key==="Escape"&&workshop&&["quizPanel","rhythmPanel","texturePanel","timbrePanel","harmonyPanel","formPanel"].includes(mode)){e.preventDefault();show("workshopPanel");return;}
@@ -838,6 +844,175 @@ hud=function(){
 function note32(shot){let x=shot.x-cam,y=shot.y;glow32(x+2,y+4,12,"#ffd480",.75);let d=shot.vx<0?-1:1;c.strokeStyle="#efb76999";c.lineWidth=1;c.beginPath();c.moveTo(x-d*4,y+6);c.lineTo(x-d*13,y+6);c.stroke();c.fillStyle="#fff2b0";c.beginPath();c.ellipse(x,y+7,3.8,2.6,-.4,0,Math.PI*2);c.fill();c.fillRect(x+2,y-2,1.5,9);c.beginPath();c.moveTo(x+3.4,y-2);c.quadraticCurveTo(x+11,y,x+8,y+4);c.strokeStyle="#fff2b0";c.lineWidth=1.5;c.stroke()}
 const oldRender32=draw;
 draw=function(){c.setTransform(RENDER_SCALE,0,0,RENDER_SCALE,0,0);c.imageSmoothingEnabled=true;c.imageSmoothingQuality="high";oldRender32()};
+
+// MFi / Gamepad API — independent of keyboard and multi-touch.
+const gamepadSupport=(()=>{
+ const status=document.getElementById('gamepadStatus');
+ const known=typeof navigator!=='undefined'&&typeof navigator.getGamepads==='function';
+ let active=-1,previous=new Set(),blocked=new Set(),lastMode=null,lastReset=-1;
+ let selected=null,focusRoot=null,usingPad=false,usedInPlay=false,hidden=false,nextRepeat=0,lastDir='',axisX=0,axisY=0,lastStatus='',confirmBox=null;
+ const pauseMode="pausePanel";
+ const labels={a:0,b:1,x:2,y:3,lb:4,rb:5,lt:6,rt:7,select:8,start:9,up:12,down:13,left:14,right:15};
+ const updateStatus=(s)=>{if(status&&s!==lastStatus){status.textContent=s;lastStatus=s;}};
+ function apply(actions){
+  if(actions.size===padHeld.size&&[...actions].every(k=>padHeld.has(k)))return;
+  padHeld.clear();for(const k of actions)padHeld.add(k);refreshInput();
+ }
+ function unselect(){if(selected)selected.classList.remove('pad-focus');selected=null;focusRoot=null;}
+ function reset(){previous.clear();blocked.clear();lastMode=null;lastReset=-1;axisX=axisY=0;lastDir='';nextRepeat=0;apply(new Set());unselect();}
+ function visible(e){
+  if(!e||!e.isConnected||e.closest('[hidden],[inert]')||e.matches(':disabled,[aria-disabled="true"]'))return false;
+  const r=e.getBoundingClientRect();return r.width>0&&r.height>0&&getComputedStyle(e).visibility!=='hidden';
+ }
+ function root(){return confirmBox||Array.from(document.querySelectorAll('.overlay')).find(visible)||null;}
+ function options(r){return r?Array.from(r.querySelectorAll('button,select,input:not([type=hidden]),textarea,[role=button],a[href]')).filter(visible):[];}
+ function scrollHost(r,e){
+  if(!r)return null;
+  for(let n=e?.parentElement;n&&n!==r.parentElement;n=n.parentElement){
+   if(n.scrollHeight>n.clientHeight+3&&/auto|scroll/.test(getComputedStyle(n).overflowY))return n;
+  }
+  return Array.from(r.querySelectorAll('.browse-content,.panel')).find(n=>visible(n)&&n.scrollHeight>n.clientHeight+3&&/auto|scroll/.test(getComputedStyle(n).overflowY))||null;
+ }
+ function reveal(r,e){
+  for(let n=e.parentElement;n&&n!==r.parentElement;n=n.parentElement){
+   if(n.scrollHeight<=n.clientHeight+3||!/auto|scroll/.test(getComputedStyle(n).overflowY))continue;
+   const a=e.getBoundingClientRect(),b=n.getBoundingClientRect();
+   const top=b.top+6,bottom=b.bottom-6;
+   if(a.top<top)n.scrollTop+=a.top-top;else if(a.bottom>bottom)n.scrollTop+=a.bottom-bottom;
+  }
+ }
+ function select(r,e,scroll=true){
+  if(selected!==e){if(selected)selected.classList.remove('pad-focus');selected=e;}
+  focusRoot=r;if(e){e.classList.add('pad-focus');if(scroll)reveal(r,e);}
+ }
+ function ensure(r,list){
+  if(r!==focusRoot||!list.includes(selected)){
+   const old=selected;const preferred=r?.id==='menu'?list.find(e=>e.id==='start'):r?.id==='story'?list.find(e=>e.id==='storyNext'):null;
+   const continuation=old&&r===focusRoot?list.find(e=>/^(CONTINUAR|REANUDAR|OTRO RETO)/i.test(e.textContent.trim())&&(e.classList.contains('primary')||/next/i.test(e.id))):null;
+   select(r,preferred||continuation||list[0]||null);
+  }
+ }
+ function adjust(e,dir){
+  if(e?.tagName==='SELECT'){
+   const opts=[...e.options].map((o,i)=>({o,i})).filter(x=>!x.o.disabled&&!x.o.hidden);
+   let i=opts.findIndex(x=>x.i===e.selectedIndex);if(opts.length){let n=opts[(i+dir+opts.length)%opts.length].i;if(n!==e.selectedIndex){e.selectedIndex=n;e.dispatchEvent(new Event('input',{bubbles:true}));e.dispatchEvent(new Event('change',{bubbles:true}));}}return true;
+  }
+  if(e?.matches('input[type=range],input[type=number]')){
+   try{dir>0?e.stepUp():e.stepDown();e.dispatchEvent(new Event('input',{bubbles:true}));e.dispatchEvent(new Event('change',{bubbles:true}));}catch{}return true;
+  }
+  return false;
+ }
+ function move(r,list,dir){
+  if(!selected)return;
+  if((dir==='left'||dir==='right')&&adjust(selected,dir==='right'?1:-1))return;
+  const box=selected.getBoundingClientRect(),cx=(box.left+box.right)/2,cy=(box.top+box.bottom)/2;
+  const vertical=dir==='up'||dir==='down',sign=dir==='up'||dir==='left'?-1:1;
+  let best=null,score=Infinity;
+  for(const e of list){if(e===selected)continue;const b=e.getBoundingClientRect(),dx=(b.left+b.right)/2-cx,dy=(b.top+b.bottom)/2-cy;
+   const ahead=(vertical?dy:dx)*sign,side=Math.abs(vertical?dx:dy);if(ahead<5)continue;
+   const s=ahead+side*2.7;if(s<score){score=s;best=e;}
+  }
+  if(best){select(r,best);return;}
+  if(vertical){
+   const scroll=scrollHost(r,selected);if(scroll){const before=scroll.scrollTop;scroll.scrollTop+=sign*Math.max(55,scroll.clientHeight*.65);if(Math.abs(scroll.scrollTop-before)>1)return;}
+  }
+  const i=list.indexOf(selected);if(list.length>1)select(r,list[(i+sign+list.length)%list.length]);
+ }
+ function cancel(r,list){
+  if(confirmBox){closeConfirm();return;}
+  if(mode===pauseMode){pause();return;}
+  const back=list.find(e=>/^(VOLVER(?:$| AL )|REGRESAR(?:$| AL ))/i.test((e.textContent||'').trim()));
+  if(back)back.click();
+ }
+ function closeConfirm(){if(confirmBox){confirmBox.remove();confirmBox=null;unselect();}}
+ function confirmNew(){
+  // ABYLA's existing native confirm is kept for touch/keyboard; pad gets a navigable equivalent.
+  if(confirmBox)return;
+  const box=document.createElement('div');box.className='pad-confirm';box.setAttribute('role','dialog');box.setAttribute('aria-modal','true');box.setAttribute('aria-label','Nueva aventura');
+  box.innerHTML='<div class="panel"><h2>¿Empezar una nueva aventura?</h2><p>Sustituirá el guardado de ABYLA. Puedes exportar una copia antes en Archivo.</p><button type="button" class="primary" data-pad-cancel>CANCELAR</button> <button type="button" data-pad-new>EMPEZAR NUEVA AVENTURA</button></div>';
+  (document.fullscreenElement||document.body).appendChild(box);confirmBox=box;box.querySelector('[data-pad-cancel]').onclick=closeConfirm;
+  box.querySelector('[data-pad-new]').onclick=()=>{closeConfirm();beginNew(true);};
+  unselect();ensure(box,options(box));
+ }
+ function activate(r,e){
+  if(!visible(e))return;
+  if(e.tagName==='SELECT'||e.matches('input[type=range],input[type=number]')){adjust(e,1);return;}
+  if(e.matches('input:not([type=checkbox],[type=radio],[type=button],[type=submit],[type=file]),textarea')){e.focus();return;}
+  if(e.id==="start"&&readSave()){confirmNew();return;}
+  e.click();
+ }
+ function read(p){
+  const down=new Set(),b=p.buttons||[],axes=p.axes||[];
+  for(const [name,i] of Object.entries(labels)){const item=b[i];if(item&&(item.pressed||item.value>=.55))down.add(name);}
+  // Standard left stick + digital cross. Hysteresis prevents stick drift/flicker.
+  const axis=(v,old)=>v>=((old===1)?.23:.35)?1:v<=-((old===-1)?.23:.35)?-1:0;
+  axisX=axis(Number(axes[0])||0,axisX);axisY=axis(Number(axes[1])||0,axisY);
+  if(axisX<0)down.add('left');if(axisX>0)down.add('right');if(axisY<0)down.add('up');if(axisY>0)down.add('down');
+  if(down.has('left')&&down.has('right')){down.delete('left');down.delete('right');}
+  if(down.has('up')&&down.has('down')){down.delete('up');down.delete('down');}
+  return down;
+ }
+ function poll(t){
+  if(!known){updateStatus('Mando: navegador sin Gamepad API.');return;}
+  if(document.hidden||hidden)return;
+  let devices;try{devices=Array.from(navigator.getGamepads()||[]).filter(p=>p&&p.connected!==false&&p.buttons?.length);}catch{if(active!==-1){active=-1;reset();if(usedInPlay&&mode==='play')pause();usedInPlay=false;}updateStatus('Mando: requiere un navegador compatible y acceso HTTPS.');return;}
+  const p=devices.find(x=>x.index===active)||devices[0];
+  if(!p){
+   if(active!==-1){active=-1;reset();if(usedInPlay&&mode==='play')pause();usedInPlay=false;}
+   updateStatus('Mando Bluetooth: conéctalo y pulsa un botón.');return;
+  }
+  if(active!==p.index){if(active!==-1&&usedInPlay&&mode==='play')pause();active=p.index;reset();usingPad=true;usedInPlay=false;}
+  updateStatus('Mando conectado · '+(p.mapping==='standard'?'controles estándar':'mapeo básico')+' · A aceptar / B volver');
+  const raw=read(p);
+  const scene=mode+(confirmBox?':confirm':'');
+  if(scene!==lastMode||lastReset!==padResetSerial){
+   blocked=new Set(raw);previous=new Set();lastMode=scene;lastReset=padResetSerial;nextRepeat=0;lastDir='';apply(new Set());unselect();
+   if(usingPad&&mode!=='play'){const r=root();if(r)ensure(r,options(r));}
+   return;
+  }
+  for(const k of [...blocked])if(!raw.has(k))blocked.delete(k);
+  const now=new Set([...raw].filter(k=>!blocked.has(k))),prior=previous,edge=k=>now.has(k)&&!prior.has(k);
+  previous=now;
+  if(now.size)usingPad=true;
+  if(edge('start')&&(mode==='play'||mode===pauseMode)){apply(new Set());pause();return;}
+  if(edge('select')){toggleFull();return;}
+  if(mode==='play'){
+   if(now.size&&!usedInPlay){usedInPlay=true;initAudio();}
+   const a=new Set();
+   if(now.has('left'))a.add('left');if(now.has('right'))a.add('right');
+   if(now.has('a')||now.has('lb'))a.add('jump');
+   if(now.has('x')||now.has('rb')||now.has('rt'))a.add('shoot');
+   if(now.has('b'))a.add('action');if(now.has('y'))a.add('power');
+   apply(a);return;
+  }
+  apply(new Set());if(!usingPad)return;
+  const r=root();if(!r){unselect();return;}
+  const list=options(r);ensure(r,list);
+  if(mode==="rhythmPanel"&&rhythm.timed&&rhythm.phase==="input"&&!rhythm.done){if(edge('a')||edge('x')||edge('rb')||edge('rt'))timedTap();return;}
+  if(edge('b')){cancel(r,list);return;}
+  if(edge('a')){activate(r,selected);return;}
+  const dir=['up','down','left','right'].find(k=>now.has(k))||'';
+  if(dir&&(dir!==lastDir||t>=nextRepeat)){
+   move(r,list,dir);nextRepeat=t+(dir===lastDir?105:340);
+  }lastDir=dir;
+  const scroll=scrollHost(r,selected);
+  if(scroll){
+   const stick=Number(p.axes?.[3])||0,amount=(now.has('rb')?10:0)-(now.has('lb')?10:0)+(Math.abs(stick)>.3?stick*13:0);
+   if(amount)scroll.scrollTop+=amount;
+  }
+ }
+ function suspend(){hidden=true;reset();}
+ function resume(){hidden=false;reset();}
+ window.addEventListener('blur',suspend);window.addEventListener('focus',resume);
+ window.addEventListener('pagehide',suspend);window.addEventListener('pageshow',resume);
+ document.addEventListener('visibilitychange',()=>document.hidden?suspend():resume());
+ window.addEventListener('gamepaddisconnected',e=>{
+  if(e.gamepad?.index===active){active=-1;reset();if(usedInPlay&&mode==='play')pause();usedInPlay=false;updateStatus('Mando desconectado. Puedes continuar con teclado o controles táctiles.');}
+ });
+ document.addEventListener('pointerdown',e=>{if(!confirmBox||!confirmBox.contains(e.target)){usingPad=false;unselect();}},true);
+ document.addEventListener('keydown',()=>{usingPad=false;unselect();},true);
+ return {poll};
+})();
 
 readPrefs();bind();updatePrefs();viewport();show("menu");requestAnimationFrame(loop);
 
