@@ -1,4 +1,14 @@
-PASS 164 questions, 82/82 grade counts, 20 unique valid patterns, independent keyboard/pointer input state and pause
+AUDITORÍA V0.7.0 — CAMPAÑA DE SIETE CAPÍTULOS
+Pruebas automatizadas del motor con renderización Canvas y atlas reales.
+Cruces de ruta principal: 153 comprobaciones aisladas (51 cruces × tres
+dificultades), sin mejoras compradas y con enemigos desactivados para
+verificar viabilidad. Las seis nuevas rutas secretas se comprobaron
+sin doble salto. Las 18 ubicaciones de secretos pertenecen a los 7 capítulos.
+Se verificó la continuidad lógica I→VII en una única partida simulada,
+resolviendo todos los sellos, derrotando jefes por colisión de proyectiles,
+guardando y restaurando entre capítulos. La prueba desplaza al jugador
+a los sellos y arenas; no es una partida manual ininterrumpida.
+PASS 308 questions, 154/154 grade counts, 20 unique valid patterns, independent keyboard/pointer input state and pause
 PASS 15 isolated main-route gaps across 3 difficulties, no upgrades
 PASS alternating pulse platforms and elevated secret route physics
 PASS grid rhythm failure/retry/success, repeat prevention and theory gate progress
@@ -12,12 +22,23 @@ PASS Sebta textures, feedback, RPG prerequisites, refuge heal, map unlocks, comp
 PASS 21 chapter IV main-route gaps across 3 difficulties, no upgrades
 PASS all three San Amaro secret routes and reward pickups without double jump
 PASS timbre exercises, hint and feedback, save migration III→IV, fragile restoration, moving support, two seals and theory, routes and revisits, two-phase Root Guardian, fourth fragment, muted visual workshop, report isolation
+PASS 24 chapter V main-route gaps across 3 difficulties, no upgrades
+PASS all 3 fortress secret routes without double jump
+PASS 48 new theory prompts; 24 listening examples; paired pulse, 3 seals, help and retry, IV→V migration; two different boss shields, interval & triad attacks, 60-page reward, resume, replay/visit, muted workshop and reports.
+PASS chapter 6 27 isolated main-route gaps across all difficulties, no upgrades
+PASS all 3 chapter 6 secret routes without double jump
+PASS chapter 7 30 isolated main-route gaps across all difficulties, no upgrades
+PASS all 3 chapter 7 secret routes without double jump
+PASS 96 new theory questions, 28 new listening examples, VI/VII migration, two-phase Bifronte, attacks, all five final seals, three non-skippable final shields, final reward, epilogue, report, backup restore, map/replay and workshop isolation
+PASS continuous campaign I→VII: all seals, projectile-driven boss victories, one purchase, persisted transitions, 7 open chapters and final epilogue
 
-Comprobación manual en Chromium de escritorio:
-- apertura de V0.4.0, continuación de un guardado simulado V0.3.0,
-  mercado con 93 páginas y mejoras compradas, entrada a San Amaro;
-- arte visible, pausa, mapa con cuatro capítulos desbloqueables;
-- taller de timbre, botones de escucha, pista armónica, respuesta y feedback.
-No se ha realizado una partida íntegra en un iPhone físico.
-Los saltos se prueban de manera aislada con enemigos desactivados: esto
-valida la viabilidad de las rutas, no la dificultad global del combate.
+Chrome (escritorio): carga real del HTML autónomo, guardado simulado V0.5.0
+(180 páginas, 12.400 puntos, mejoras compradas), transición V→VI, arte y HUD,
+pausa, guardar y salir, taller de forma, audición iniciada mediante botón,
+pista visual, corrección, epílogo desde un guardado simulado y los siete
+capítulos desbloqueados en el mapa. Las opciones de forma se ajustaron
+después para que tuvieran igual número de frases y se repitió la suite.
+Las dos pistas nuevas decodifican correctamente (32.04 s cada una).
+No se ha hecho una escucha humana íntegra ni una prueba manual integral
+en iPhone físico. La dificultad real, ritmo global de partida y ergonomía
+táctil quedan como objetivos del playtest V0.7.0.

@@ -1,5 +1,5 @@
 MUSICA ARCANUM II: ABYLA — EL CANTO DE LOS DOS MARES
-V0.4.0 · EL BOSQUE DE SAN AMARO
+V0.7.0 · CAMPAÑA COMPLETA
 
 INICIO RÁPIDO
 Abre index.html en un navegador moderno. El archivo es autónomo, sin recursos
@@ -9,7 +9,60 @@ repositorio existente, conserva la configuración Pages y espera su despliegue.
 No subas el ZIP sin descomprimir. No borres los datos locales del navegador.
 Antes de actualizar, exporta la copia JSON desde Archivo de Abyla.
 
-NOVEDADES V0.4.0
+NOVEDADES V0.6.0 + V0.7.0 (ENTREGA CONJUNTA)
+- VI. Columna de Hércules: nueve cruces, tres sellos, tres secretos, cuatro
+  refugios, nuevos autómatas de lira y espíritus alados. Guardián Bifronte
+  con dos fases de forma y contraste.
+- VII. Umbral de los dos mares: diez cruces, cinco sellos acumulativos,
+  tres secretos, cuatro refugios y Señor del Silencio con tres fases
+  obligatorias (ritmo, tríadas, forma). Epílogo y resumen de la campaña.
+- Escenarios y atlas originales de inspiración 32 bits; dos pistas de
+  música ambiental original. La columna y el santuario son imaginados.
+- 96 preguntas nuevas (48 por capítulo), 308 de teoría en total,
+  154 por curso, más 20 ritmos, 9 texturas, 12 timbres, 12 intervalos,
+  12 tríadas, 16 formas y 12 contrastes (93 ejemplos prácticos).
+- Los ejercicios son ejemplos didácticos originales. Las formas tienen
+  opciones con igual número de frases, y la audición puede repetirse.
+  Pistas visuales, correcciones, registro formativo y taller sin efectos
+  sobre la campaña.
+- 7 capítulos jugables, 51 cruces principales, 18 secretos de ubicación
+  y seis mercados intermedios. El mapa permite revisitar capítulos
+  desbloqueados y repetir encuentros tras la victoria.
+- Se conserva el formato de guardado y las mejoras de las versiones
+  anteriores. Copia de seguridad / restauración JSON; informe JSON y CSV.
+- La aventura está completa; V0.7.0 sigue siendo la versión para playtest.
+  Pendiente comprobar sensaciones de juego y fluidez en equipos reales.
+  Consulta PLAYTEST.txt para tu primera partida integral.
+
+NOVEDADES CONSERVADAS DE V0.5.0
+- Quinto capítulo: La fortaleza del Desnarigado, ambiente fantástico original
+  de inspiración 32 bits con fortaleza, tormenta costera y nueva banda sonora.
+- Ocho cruces de plataformas, puentes alternantes por pulsos, elevadores,
+  plataformas móviles y frágiles; tres rutas secretas y cuatro refugios.
+- Centinelas de piedra y diapasones espectrales. Tres sellos: intervalos,
+  teoría y tríadas. Custodio de la Discordancia: dos fases, con escudos
+  musicales distintos, ataques a dos alturas y caída de tríadas.
+- 48 preguntas nuevas (24 por curso): 212 en total, 106 por curso.
+  12 ejemplos originales de intervalos y 12 de tríadas (mayor, menor y
+  disminuida), con audición, arpegios y representación visual en semitonos.
+- Taller ampliado, informes musicales y progreso de cinco capítulos de siete.
+- Quinto fragmento y 60 páginas de recompensa por derrotar al Custodio.
+- Compatibilidad con guardados de V0.4.1 y anteriores, incluidas mejoras.
+- El Desnarigado es una reinterpretación fantástica, no una reproducción
+  arquitectónica ni histórica. El fuerte real es patrimonio de Ceuta.
+
+NOVEDADES CONSERVADAS DE V0.4.1 · EDICIÓN GRÁFICA
+- Cuatro escenarios rediseñados, con pintura digital de inspiración 32 bits.
+- Orfeo con seis poses de pie, carrera, salto y ataque; 12 sprites del
+  bestiario marino/urbano y cuatro del bosque, incluidos los cuatro jefes.
+- Render a 1280 × 720 sobre la misma lógica de 640 × 360; texturas de terreno,
+  plataformas, destellos, luces, agua, páginas y sellos rediseñados.
+- Menús y botones con tonos azul noche, bronce y dorado.
+- No se modifica la jugabilidad, la geometría, los hitboxes, las preguntas,
+  el audio, las recompensas ni el formato de guardado de V0.4.0.
+- HTML autónomo optimizado: atlas WebP (sprites sin pérdida, fondo comprimido).
+
+NOVEDADES CONSERVADAS DE V0.4.0
 - Cuarto capítulo inspirado en el bosque de San Amaro, Ceuta.
 - Arte 16 bits original, nuevo entorno, enemigos de corteza y polillas
   mágicas, banda sonora propia y secuencia narrativa.
@@ -26,7 +79,7 @@ NOVEDADES V0.4.0
 - Taller musical sin efectos en el progreso de la aventura. Mapa acumulativo:
   cuatro capítulos jugables de siete previstos, revisitas, mercado y mejoras
   RPG de las anteriores versiones.
-- Compresión sin pérdida de las imágenes dentro del HTML autónomo.
+- HTML autónomo con las imágenes y sonidos integrados.
 
 CONTROLES
 Flechas o A/D: movimiento · Espacio/W/↑: salto · X/J: disparo de notas.
@@ -48,4 +101,4 @@ por ubicación. Las partidas nuevas sí guardan cada capítulo por separado.
 Los datos permanecen localmente en el navegador; no se envían a servidores.
 El escenario de San Amaro es una ambientación fantástica inspirada en
 Ceuta, no una reproducción exacta del parque ni un inventario de especies.
-Siguiente episodio previsto: La fortaleza del Desnarigado (V0.5.0).
+Los siete episodios previstos están implementados. Próximo paso: playtest integral y ajuste de dificultad/experiencia hacia V1.0.

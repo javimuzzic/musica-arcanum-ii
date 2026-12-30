@@ -9,3 +9,19 @@ V0.4.0: el entorno de San Amaro es inspiración artística; los personajes,
 enemigos y paisaje son ficción, no una reconstrucción científica del lugar.
 Música ambiental original del cuarto capítulo; ejercicios de timbre
 sintético y gráficas esquemáticas desarrollados para el juego.
+
+V0.4.1: cuatro escenas y atlas originales generados para este videojuego; la representación es fantástica y no pretende reconstruir fielmente la Ceuta histórica. Arte de interfaces y terreno procedimental propio.
+
+V0.5.0: Castillo del Desnarigado, inspiración patrimonial:
+https://www.patrimonioculturalceuta.es/castillo-desnarigado
+https://patrimoniocultural.defensa.gob.es/es/centros/museo-ceuta/portada
+El capítulo propone ficción mitológica, no una reconstrucción histórica.
+Ilustraciones de fondo y atlas originales; música ambiental original
+generada específicamente para el capítulo. Intervalos y acordes aislados
+sintetizados con fines de educación auditiva.
+
+V0.6.0 y V0.7.0: escenarios fantásticos inspirados en la tradición de
+Abyla y los pilares de Hércules, no reconstrucciones de monumentos.
+Relato, personajes, arte de escenarios y atlas originales para el juego.
+Dos pistas instrumentales ambientales originales y ejercicios didácticos
+sintetizados, con frases breves no derivadas de obras protegidas.

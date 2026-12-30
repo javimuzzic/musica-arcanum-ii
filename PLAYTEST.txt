@@ -1,0 +1,31 @@
+ABYLA V0.7.0 — GUÍA PARA LA PRIMERA PARTIDA INTEGRAL
+Antes de empezar: exporta tu guardado actual en Archivo de Abyla si quieres
+conservarlo. "Nueva aventura" reinicia la única partida local al confirmar.
+Para una evaluación de dificultad comparable, usa Arcade y el curso que
+prefieras (Mixto combina los contenidos de ambos cursos).
+
+CAPÍTULOS
+I. Almadraba silenciosa — pulso y ritmo.
+II. Murallas del Eco — compases y figuras.
+III. Ecos de Sebta — texturas.
+IV. Bosque de San Amaro — timbre.
+V. Fortaleza del Desnarigado — intervalos y armonía.
+VI. Columna de Hércules — forma y contraste.
+VII. Umbral de los dos mares — síntesis y desenlace.
+
+Durante la partida, apunta si es posible:
+- Capítulo / refugio / dificultad / plataforma: ¿fracaso por ejecución,
+  por falta de claridad de la señal, por enemigo o por control táctil?
+- Jefes: tiempo para vencer, sensación de dificultad y variedad de patrones.
+- Mercado: mejoras que compras, si sobran o faltan páginas, qué mejoras
+  realmente te resultan útiles.
+- Aprendizaje: qué preguntas o ejercicios se repiten, cuáles son demasiado
+  fáciles o difíciles, si las pistas ayudan y si se entiende el feedback.
+- Móvil: pantalla completa, controles simultáneos, pausa, desplazamiento
+  vertical de paneles y audición.
+- Al acabar: tiempo activo, puntuación, aciertos, secretos, sensación de
+  progreso, ganas de rejugar y temas que te gustaría ampliar.
+
+En el epílogo puedes descargar Informe final (JSON o CSV) y regresar al
+mapa para revisar las rutas pendientes. Las estadísticas son locales y
+formativas; no son una calificación oficial ni se envían a terceros.
