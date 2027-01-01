@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="es">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#111a24"><title>ABYLA · El canto de los dos mares · V0.7.1</title><style>
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#111a24"><title>ABYLA · El canto de los dos mares · V0.7.2</title><style>
 :root{color-scheme:dark;--ink:#121e2b;--panel:#192938;--teal:#70dbc8;--gold:#ffda90;--muted:#a9c2c7;--line:#46616a;--vvh:100dvh;--vvw:100vw}
 *{box-sizing:border-box}html,body{margin:0;min-height:100%;background:#0d1520;color:#e5efeb;font-family:ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",monospace;overscroll-behavior:none}body{display:flex;justify-content:center;align-items:flex-start;background:radial-gradient(ellipse at 50% 20%,#263d46 0,#121b28 43%,#0b1320 90%)}button,select,input{font:inherit}button{border:1px solid #6b8a8b;border-bottom-width:3px;background:#233b48;color:#e5f4ef;padding:10px 13px;font-weight:700;cursor:pointer;border-radius:4px;line-height:1.15;-webkit-tap-highlight-color:transparent;touch-action:manipulation}button:hover,button:focus-visible{border-color:var(--gold);background:#37535b;outline:2px solid #ffda9055;outline-offset:1px}button:active{transform:translateY(1px);border-bottom-width:2px}button[disabled]{opacity:.4;cursor:not-allowed}button.primary{background:#9e673b;color:#fff4d5;border-color:#ffc97c;box-shadow:0 2px 0 #533c2a}.subtle{background:#1b2c39}.danger{background:#5b3742;border-color:#ad6668}.small{padding:7px 10px;font-size:12px}.app{width:min(1200px,100%);padding:10px max(10px,env(safe-area-inset-right)) 10px max(10px,env(safe-area-inset-left));padding-top:max(8px,env(safe-area-inset-top));padding-bottom:max(8px,env(safe-area-inset-bottom))}.top{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px}.brand{font-weight:bold;font-size:18px;letter-spacing:1px;color:var(--gold);white-space:nowrap}.brand small{font-size:10px;color:var(--muted);letter-spacing:0}.toolbar{display:flex;gap:5px}.screen{position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;border:3px solid #587b80;outline:1px solid #b98f54;background:#152532;box-shadow:0 12px 30px #04091499;isolation:isolate}canvas{display:block;width:100%;height:100%;image-rendering:auto;touch-action:none}.overlay{position:absolute;inset:0;display:grid;place-items:center;padding:clamp(8px,2vw,24px);background:#0913229c;z-index:3;overflow:hidden}.overlay[hidden]{display:none!important}.panel{display:flex;flex-direction:column;max-height:100%;width:min(100%,660px);background:linear-gradient(145deg,#172b36f7,#121e2dfb);border:1px solid #8dac9d;box-shadow:0 0 0 3px #152c39,0 0 0 5px #a9875d,0 12px 35px #06141b9e;padding:clamp(10px,2.2vw,25px);overflow:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;touch-action:pan-y}.panel h1,.panel h2,.panel h3{margin:0;color:var(--gold);line-height:1.12}.panel p{font-size:14px;line-height:1.5;margin:8px 0}.eyebrow{font-size:11px;color:#8ce4d0;letter-spacing:2px;text-transform:uppercase;font-weight:700}.heroTitle{text-align:center}.heroTitle h1{font-family:Georgia,serif;font-size:clamp(34px,6.6vw,82px);letter-spacing:.11em;color:#ffe4a0;text-shadow:0 3px #694d3e,0 5px #152a3a;margin:5px 0 1px}.subtitle{font-size:clamp(13px,2.5vw,25px);color:#e2d5a5;letter-spacing:.1em}.motto{font-size:12px;color:#a8d7ce;margin:10px 0 14px}.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.meta{display:flex;gap:10px;margin:12px 0 7px}.meta label{display:flex;flex:1;min-width:0;flex-direction:column;font-size:11px;color:#94d4c6;gap:3px;letter-spacing:.05em}select,input[type=range]{width:100%;min-width:0}select{color:white;background:#203d49;border:1px solid #72938f;border-radius:3px;padding:8px;font-size:13px}.panelHeader{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:12px}.panelHeader h2{font-size:clamp(18px,3vw,30px)}.content{overflow:auto;touch-action:pan-y}.hint{color:var(--muted);font-size:12px;line-height:1.5}.status{min-height:1.2em;color:var(--teal);font-size:13px;line-height:1.4;margin-top:8px}.status.bad{color:#ffb198}.info{background:#0b1c28;border:1px solid #415d67;padding:10px;margin:8px 0}.controls{display:flex;justify-content:space-between;align-items:center;gap:6px;margin-top:9px;user-select:none;-webkit-user-select:none;touch-action:none}.keygroup{display:flex;gap:6px;align-items:center}.key{min-width:clamp(46px,8vw,82px);height:clamp(43px,8vw,67px);font-size:clamp(15px,2vw,23px);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:4px;touch-action:none;user-select:none;-webkit-user-select:none;border:1px solid #789591;border-bottom:3px solid #19252f;background:#263f4a;color:#caede3}.key span{font-size:9px;color:#c5d6cd;letter-spacing:.02em}.key.action{color:#eeda97}.key.held{background:#987043;border-color:#ffd78f;transform:translateY(2px);color:white}.footer{display:flex;justify-content:space-between;gap:6px;font-size:11px;line-height:1.4;color:#a2b9bc;margin-top:6px}.storyPanel{align-self:end;width:100%;max-width:680px;background:#0e2230ec;padding:16px 21px}.storyPanel p{font-size:clamp(12px,2vw,17px)}.storyPanel button{align-self:end}.storyTag{color:#92d9cc;font-size:12px;letter-spacing:1px}.storyName{font-size:22px;color:var(--gold);margin:5px 0}.option{display:block;text-align:left;width:100%;margin-bottom:6px;padding:10px}.option.correct{background:#275d43;border-color:#91e4aa}.option.wrong{background:#713d41;border-color:#efa3a3}.beats{display:flex;gap:5px;align-items:center;justify-content:center;margin:10px 0}.beat{border:2px solid #577b7f;flex:1;min-width:0;height:40px;display:grid;place-items:center;background:#122834;color:#82b5b5;border-radius:3px;font-size:15px}.beat.active{color:#172126;background:#ffe0a2;border-color:#fff1b1}.beat.hit{border-color:#63e7cc;box-shadow:inset 0 0 0 2px #4cc7ae}.beat.accent{border-color:#cb9953}.cells{display:grid;grid-template-columns:repeat(8,1fr);gap:4px;margin:8px 0}.cells button{min-width:0;height:38px;padding:3px;color:#98afa9}.cells button.on{background:#a66b3c;color:#fff5cb;border-color:#f7d48e}.rhythmTap{font-size:20px;min-height:46px;width:100%;margin:4px 0}.shopRow{display:grid;grid-template-columns:1fr auto;align-items:center;gap:8px;background:#102533;border:1px solid #44676d;padding:9px;margin:6px 0}.shopRow h3{font-size:15px}.shopRow p{margin:4px 0;font-size:12px}.statgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:7px}.stat{padding:10px;background:#102632;border:1px solid #45656a;font-size:11px;color:#9cc0bc}.stat strong{font-size:22px;color:#f8d999;display:block;margin:4px 0}.storyPanel .actions,.actions{display:flex;gap:7px;flex-wrap:wrap;margin-top:8px;justify-content:flex-end}.progress{height:5px;margin-top:6px;background:#182b36;border:1px solid #527a7f}.progress>div{height:100%;background:#f9c975;width:0%}html.playing,html.playing body,html.playing .app{overflow:hidden;touch-action:none;overscroll-behavior:none}html.playing .key{touch-action:none}html.immersive{overflow:hidden;height:var(--vvh)}html.immersive body{height:var(--vvh);overflow:hidden}html.immersive .app,.app:fullscreen{height:var(--vvh);width:var(--vvw);max-width:100%;max-height:100%;display:flex;flex-direction:column;justify-content:center;margin:auto;background:#0e1821;padding:5px max(5px,env(safe-area-inset-right)) max(5px,env(safe-area-inset-bottom)) max(5px,env(safe-area-inset-left))}.app:fullscreen .screen,html.immersive .screen{width:min(100%,calc((var(--vvh) - 102px) * 16 / 9));margin:auto;flex-shrink:0}.app:fullscreen .controls,html.immersive .controls{width:min(100%,calc((var(--vvh) - 102px) * 16 / 9));margin:6px auto}.app:fullscreen .footer,html.immersive .footer,.app:fullscreen .progress,html.immersive .progress{display:none}.app:fullscreen .top,html.immersive .top{width:min(100%,calc((var(--vvh) - 102px) * 16 / 9));margin:0 auto 5px}.app:fullscreen .key,html.immersive .key{height:42px}
 @media(max-width:680px){.brand{font-size:12px}.brand small{font-size:8px}.toolbar button{font-size:9px;padding:6px 7px}.top{gap:4px}.overlay{padding:7px}.panel{padding:10px;box-shadow:0 0 0 2px #152c39,0 0 0 3px #a9875d}.panel p{font-size:12px}.panel button{padding:8px;font-size:12px}.heroTitle h1{font-size:34px}.motto{display:none}.meta{margin:6px 0}.meta label{font-size:9px}select{font-size:11px;padding:4px}.subtitle{font-size:13px}.keygroup{gap:4px}.controls{margin-top:5px}.key{min-width:47px;height:45px}.footer{font-size:9px}.screen{border-width:2px}.storyPanel{padding:8px}.storyName{font-size:17px}.panelHeader{margin-bottom:5px}.beats{margin:5px 0}.beat{height:27px}.cells button{height:28px}.rhythmTap{min-height:35px}.stat{padding:6px}.stat strong{font-size:17px}}
@@ -47,9 +47,159 @@ button.primary{background:linear-gradient(#cba46d,#906036 55%,#6e442a);border-co
 #gamepadStatus{font-size:10px;line-height:1.35;color:#e3c991;margin:6px 0 2px;text-align:center}
 .pad-confirm{position:fixed;inset:0;z-index:9999;display:flex;align-items:center;justify-content:center;padding:14px;background:#090e18ed}
 .pad-confirm .panel{max-width:460px;width:100%;text-align:center;max-height:90vh;overflow:auto}
+</style>
+<style>
+/* V0.7.2 — safe-viewport theatre and independently held arcade inputs.
+   The 640 × 360 world and 1280 × 720 drawing buffer are not resized. */
+html.playing,html.playing body{
+ width:100%;height:100%;min-height:0;overflow:hidden;overscroll-behavior:none;
+ touch-action:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;
+}
+html.playing body,html.immersive body{
+ position:fixed;top:0;left:0;right:auto;bottom:auto;
+ width:var(--vvw,100vw);height:var(--vvh,100dvh);min-height:0;
+ margin:0;overflow:hidden;overscroll-behavior:none;
+}
+html.playing .app,html.playing .screen,html.playing #game,
+html.playing .controls,html.playing .keygroup,html.playing .key,
+html.playing .key span,html.playing .toolbar,html.playing .toolbar button{
+ touch-action:none;-webkit-user-select:none;user-select:none;
+ -webkit-touch-callout:none;-webkit-tap-highlight-color:transparent;
+}
+html.playing .key{flex-shrink:0;transform:none}
+html.playing .key.held{transform:translateY(2px)}
+html.immersive,html.immersive body{height:var(--vvh,100dvh);width:var(--vvw,100vw);min-height:0;overflow:hidden;background:#0b141d;overscroll-behavior:none}
+html.immersive .app{
+ position:relative;display:flex;flex-direction:column;align-items:stretch;justify-content:center;
+ width:100%;height:100%;max-width:none;max-height:none;min-height:0;
+ margin:0;gap:4px;background:#0b141d;
+ padding:max(4px,env(safe-area-inset-top,0px)) max(4px,env(safe-area-inset-right,0px)) max(4px,env(safe-area-inset-bottom,0px)) max(4px,env(safe-area-inset-left,0px));
+}
+html.immersive .top{width:100%;margin:0;flex:0 0 auto;min-width:0}
+html.immersive .toolbar{flex-shrink:0}
+html.immersive .screen{
+ flex:1 1 0;min-height:0;min-width:0;margin:0;width:100%;height:auto;
+ aspect-ratio:auto;box-shadow:none;border:0;outline:0;background:#0b141d;
+}
+html.immersive #game{
+ width:100%;height:100%;max-width:100%;max-height:100%;display:block;
+ object-fit:contain;object-position:center;background:#0b141d;aspect-ratio:auto;
+}
+html.immersive .controls{width:100%;margin:0;flex:0 0 auto}
+html.immersive .controls .key{height:44px}
+html.immersive:not(.playing) .controls,html.immersive .footer,html.immersive .progress{display:none}
+html.immersive .overlay{position:absolute;inset:0;overflow:hidden;padding:8px}
+html.immersive .panel{max-height:100%;min-height:0;overscroll-behavior:contain;touch-action:pan-y}
+html.immersive .pad-confirm .panel{max-height:100%;touch-action:pan-y}
+html.immersive.touch-device .brand small{display:none}
+/* WebKit should not auto-zoom the grade/difficulty selectors or file picker. */
+html.touch-device select,html.touch-device input[type="file"],html.touch-device input[type="text"],html.touch-device textarea{font-size:16px}
+/* Landscape on a phone: the entire safe viewport is the playfield, with the
+   controls overlaid instead of reserving two rows above/below the scene. */
+@media (orientation:landscape){
+ html.immersive.touch-device .app{
+  --edge:14px;--key-w:clamp(44px,6.7vw,62px);--key-h:clamp(44px,calc(var(--vvh,100vh)*.13),57px);--key-gap:4px;
+  position:relative;display:block;width:100%;height:100%;padding:0;
+ }
+ html.immersive.touch-device .screen{
+  position:absolute;inset:0;width:100%;height:100%;max-width:none;max-height:none;
+  margin:0;border:0;outline:0;box-shadow:none;
+ }
+ html.immersive.touch-device #game{
+  position:absolute;
+  top:env(safe-area-inset-top,0px);left:env(safe-area-inset-left,0px);
+  width:calc(100% - env(safe-area-inset-left,0px) - env(safe-area-inset-right,0px));
+  height:calc(100% - env(safe-area-inset-top,0px) - env(safe-area-inset-bottom,0px));
+ }
+ html.immersive.touch-device .controls{
+  position:absolute;z-index:10;
+  left:calc(env(safe-area-inset-left,0px) + var(--edge));
+  right:calc(env(safe-area-inset-right,0px) + var(--edge));
+  bottom:calc(env(safe-area-inset-bottom,0px) + var(--edge));
+  display:flex;justify-content:space-between;width:auto;margin:0;gap:0;
+  pointer-events:none;
+ }
+ html.immersive.touch-device:not(.playing) .controls{display:none}
+ html.immersive.touch-device .keygroup{gap:var(--key-gap);pointer-events:none}
+ html.immersive.touch-device .controls .key{
+  pointer-events:auto;min-width:0;width:var(--key-w);height:var(--key-h);
+  padding:2px 3px;font-size:clamp(17px,2.4vw,23px);
+  border:1px solid #aebeb0;border-bottom:2px solid #677b77;
+  background:linear-gradient(#3a5160dc,#172a35dc);box-shadow:0 2px 6px #0008;
+  -webkit-backdrop-filter:none;backdrop-filter:none;
+ }
+ html.immersive.touch-device .controls .key span{font-size:9px;line-height:1.05;white-space:nowrap;pointer-events:none}
+ html.immersive.touch-device .controls .key.held{background:linear-gradient(#c9a26cf5,#8b5d38f5);border-color:#ffe0a2;color:#fff4d8}
+ html.immersive.touch-device .top{
+  position:absolute;z-index:12;
+  bottom:calc(env(safe-area-inset-bottom,0px) + var(--edge));
+  left:calc(env(safe-area-inset-left,0px) + var(--edge) + 2 * var(--key-w) + var(--key-gap) + 6px);
+  right:calc(env(safe-area-inset-right,0px) + var(--edge) + 4 * var(--key-w) + 3 * var(--key-gap) + 6px);
+  width:auto;height:var(--key-h);margin:0;justify-content:center;align-items:center;
+  pointer-events:none;
+ }
+ html.immersive.touch-device .brand{display:none}
+ html.immersive.touch-device .toolbar{pointer-events:none;gap:4px}
+ html.immersive.touch-device .toolbar button{
+  pointer-events:auto;width:44px;min-width:44px;height:44px;min-height:44px;
+  padding:0;border:1px solid #bca47c;background:#25343edc;
+  box-shadow:0 2px 5px #0007;font-size:0;line-height:1;display:grid;place-items:center;
+ }
+ html.immersive.touch-device .toolbar button::before{font-size:21px;font-weight:700;color:#f5dc9b}
+ html.immersive.touch-device #sound::before{content:'♫'}
+ html.immersive.touch-device #sound[aria-pressed="false"]::before{content:'×'}
+ html.immersive.touch-device #pause::before{content:'Ⅱ'}
+ html.immersive.touch-device #pause[aria-pressed="true"]::before{content:'▶'}
+ html.immersive.touch-device #full::before{content:'⛶'}
+ html.immersive.touch-device #full[aria-pressed="true"]::before{content:'↙'}
+ html.immersive.touch-device:not(.playing) .top{
+  top:calc(env(safe-area-inset-top,0px) + 4px);bottom:auto;left:auto;
+  right:calc(env(safe-area-inset-right,0px) + 6px);height:44px;
+ }
+ html.immersive.touch-device .overlay{
+  inset:calc(env(safe-area-inset-top,0px) + 52px) env(safe-area-inset-right,0px) env(safe-area-inset-bottom,0px) env(safe-area-inset-left,0px);
+  padding:4px 8px 8px;
+ }
+ html.immersive.touch-device .panel{max-height:100%;overflow-y:auto;-webkit-overflow-scrolling:touch}
+ /* On very narrow landscape viewports, put the utility buttons above the
+    scene so the six gameplay controls cannot overlap them. */
+}
+@media (orientation:landscape) and (max-width:530px){
+ html.immersive.touch-device.playing .top{
+  top:calc(env(safe-area-inset-top,0px) + 4px);bottom:auto;left:auto;
+  right:calc(env(safe-area-inset-right,0px) + 6px);height:44px;
+ }
+}
+@media (orientation:portrait){
+ html.immersive.touch-device.playing .app{justify-content:center;gap:8px}
+ html.immersive.touch-device.playing .screen{flex:0 0 auto;aspect-ratio:16/9;width:100%;height:auto}
+ html.immersive.touch-device .toolbar{gap:3px}
+ html.immersive.touch-device .toolbar button{width:44px;min-width:44px;height:44px;min-height:44px;font-size:0;padding:0;display:grid;place-items:center}
+ html.immersive.touch-device .toolbar button::before{font-size:21px;font-weight:700;color:#f5dc9b}
+ html.immersive.touch-device #sound::before{content:'♫'}
+ html.immersive.touch-device #sound[aria-pressed="false"]::before{content:'×'}
+ html.immersive.touch-device #pause::before{content:'Ⅱ'}
+ html.immersive.touch-device #pause[aria-pressed="true"]::before{content:'▶'}
+ html.immersive.touch-device #full::before{content:'⛶'}
+ html.immersive.touch-device #full[aria-pressed="true"]::before{content:'↙'}
+ html.immersive.touch-device .controls{gap:4px;padding:4px 0}
+ html.immersive.touch-device .keygroup{gap:3px}
+ html.immersive.touch-device .controls .key{width:clamp(44px,13vw,60px);min-width:44px;height:52px;padding:2px;font-size:17px}
+ html.immersive.touch-device .controls .key span{font-size:8px;white-space:nowrap}
+}
+/* Normal (non-expanded) arcade play remains fixed to the visible viewport too.
+   No browser scroll/pinch is needed for simultaneous control presses. */
+@media(max-height:500px) and (orientation:landscape){
+ html.playing:not(.immersive) .app{height:100%;max-height:100%;min-height:0;width:100%;max-width:1200px;display:flex;flex-direction:column;
+  padding:max(3px,env(safe-area-inset-top,0px)) calc(env(safe-area-inset-right,0px) + 10px) calc(env(safe-area-inset-bottom,0px) + 10px) calc(env(safe-area-inset-left,0px) + 10px)}
+ html.playing:not(.immersive) .screen{flex:1 1 0;min-height:0;aspect-ratio:auto}
+ html.playing:not(.immersive) #game{object-fit:contain}
+ html.playing:not(.immersive) .controls,html.playing:not(.immersive) .top{flex:0 0 auto}
+ html.playing:not(.immersive) .key{height:44px;min-width:44px}
+}
 </style></head>
 <body><main id="app" class="app">
-<header class="top"><div class="brand">ABYLA <small>V0.7.1 · MUSICA ARCANUM II</small></div><div class="toolbar"><button id="sound" class="small" aria-pressed="true">SONIDO: SÍ</button><button id="pause" class="small" disabled aria-label="Pausar partida">PAUSA</button><button id="full" class="small" aria-pressed="false">⛶ PANTALLA COMPLETA</button></div></header>
+<header class="top"><div class="brand">ABYLA <small>V0.7.2 · MUSICA ARCANUM II</small></div><div class="toolbar"><button id="sound" class="small" aria-pressed="true">SONIDO: SÍ</button><button id="pause" class="small" disabled aria-label="Pausar partida">PAUSA</button><button id="full" class="small" aria-pressed="false">⛶ PANTALLA COMPLETA</button></div></header>
 <div class="screen" id="screen"><canvas width="1280" height="720" id="game" role="img" aria-label="ABYLA: Orfeo en la costa de Ceuta"></canvas>
 <section id="menu" class="overlay"><div class="panel heroTitle"><div class="eyebrow">MUSICA ARCANUM II</div><h1>ABYLA</h1><div class="subtitle">EL CANTO DE LOS DOS MARES</div><div class="motto">La Almadraba · Las Murallas · Sebta · San Amaro · Desnarigado · Hércules · Los Dos Mares</div><div class="meta"><label>CONTENIDO<select id="grade"><option value="1">1.º ESO · Sonido y ritmo</option><option value="2">2.º ESO · Aplicación</option><option value="mix">Mixto · Todos los contenidos</option></select></label><label>DIFICULTAD<select id="difficulty"><option value="easy">Aprendiz</option><option value="normal" selected>Arcade</option><option value="hard">Recreativa</option></select></label></div><div class="grid2"><button class="primary" id="start">NUEVA AVENTURA</button><button id="continue" disabled>CONTINUAR</button><button id="guide">GUÍA DE JUEGO</button><button id="archive">ARCHIVO DE ABYLA</button><button id="practice">TALLER MUSICAL</button><button id="menuMap" disabled>MAPA DE ABYLA</button><button id="options">AJUSTES</button></div><p id="gamepadStatus" role="status" aria-live="polite">Mando Bluetooth: conéctalo y pulsa un botón.</p><div class="status" id="menuStatus"></div></div></section>
 <section id="story" class="overlay" hidden><div class="panel storyPanel"><div class="storyTag" id="storyTag"></div><div class="storyName" id="storyName"></div><p id="storyText"></p><div class="actions"><button id="skipStory" class="subtle">OMITIR</button><button id="storyNext" class="primary">CONTINUAR ›</button></div></div></section>
@@ -76,7 +226,7 @@ button.primary{background:linear-gradient(#cba46d,#906036 55%,#6e442a);border-co
 <section id="marketPanel" class="overlay" hidden><div class="panel"><div class="eyebrow" id="marketTag">CAPÍTULO I · COMPLETADO</div><div class="panelHeader"><h2 id="marketTitle">El refugio de la Almadraba</h2><button id="marketReport">INFORME</button></div><p id="marketStory"></p><div class="info" id="marketPages"></div><div id="shop"></div><div class="actions"><button id="nextChapter" class="primary">CONTINUAR A LAS MURALLAS</button><button id="replay">REPETIR CAPÍTULO CON MEJORAS</button><button id="marketMap">MAPA DE ABYLA</button><button id="marketMenu" class="primary">GUARDAR Y MENÚ</button></div><p class="hint" id="marketHint"></p></div></section>
 </div><div class="progress"><div id="progressBar"></div></div>
 <nav class="controls" aria-label="Controles táctiles"><div class="keygroup"><button class="key" data-key="left" aria-label="Izquierda">◀<span>IZQ.</span></button><button class="key" data-key="right" aria-label="Derecha">▶<span>DER.</span></button></div><div class="keygroup"><button class="key" data-key="power" aria-label="Don de resonancia">✧<span>DON</span></button><button class="key action" data-key="action" aria-label="Interactuar">E<span>ACCIÓN</span></button><button class="key action" data-key="jump" aria-label="Saltar">▲<span>SALTO</span></button><button class="key action" data-key="shoot" aria-label="Disparar notas">♫<span>NOTA</span></button></div></nav>
-<footer class="footer"><span>← → mover · espacio saltar · X disparar · E interactuar · C don</span><span id="footStatus">V0.7.1 · Siete capítulos</span></footer>
+<footer class="footer"><span>← → mover · espacio saltar · X disparar · E interactuar · C don</span><span id="footStatus">V0.7.2 · Siete capítulos</span></footer>
 </main><script>
 // ABYLA: 36 unique curriculum prompts, stable separate IDs, 8 original rhythm patterns.
 // [grade,topic,prompt,choices,correct,explanation,hint]
@@ -167,7 +317,10 @@ const clamp=(v,l,h)=>Math.max(l,Math.min(v,h)),rand=(a,b)=>a+Math.random()*(b-a)
 const number=(n,min,max,def=0)=>Number.isFinite(n)?clamp(Math.floor(n),min,max):def, uniq=a=>[...new Set(a)];
 const defaultPrefs={sound:true,music:true,fx:true,pulse:true,assist:true,latency:0};
 let prefs={...defaultPrefs},mode="menu",overlayBack="menu",reportBack="pausePanel",worldTime=0,tick=0,cam=0,player=null,state=null,ground=[],platforms=[],enemies=[],pickups=[],gates=[],shots=[],hazards=[],particles=[],boss=null,beatIndex=-1,acc=0,last=performance.now(),storyPos=0,notice="",noticeTime=0,context=null,currentQ=null,answerLocked=false,questionHint=false,workshop=false,practiceUsed=[],practiceRhythm=0,saveError=false,backupPending=null;
-let memorySave=null,memoryDirty=false;const keyboard=new Set(),pointers=new Map(),padHeld=new Set();let padResetSerial=0;const input={left:false,right:false,jump:false,shoot:false,action:false,power:false},prev={jump:false,action:false,power:false};
+let memorySave=null,memoryDirty=false;const keyboard=new Set(),pointers=new Map(),touchHeld=new Map(),padHeld=new Set();let padResetSerial=0;
+// A contact that began in the game remains consumed until it ends, even if a
+// pause, quiz, change of orientation or app switch has since cleared the inputs.
+const ownedTouches=new Set(),toolbarTouches=new Map();let recentToolbarTouch=null;const input={left:false,right:false,jump:false,shoot:false,action:false,power:false},prev={jump:false,action:false,power:false};
 const rhythm={pattern:null,selected:new Set(),timed:false,phase:"idle",start:0,hits:[],hint:false,done:false,showUntil:0,expected:[],previewIndex:-1};
 const BEAT_MS=BEAT*1000,SUB=BEAT_MS/2;
 let audioCtx=null,voices=new Set(),music=null,musicPlaying=false,lastPulse=-1;
@@ -214,7 +367,7 @@ function persist(){if(!state)return;state.elapsed=Math.round(worldTime*1000+elap
  state.journeys ||= {};state.journeys[state.chapter]=captureJourney(state);const copy=normalizeSave(state);if(!copy)return;memorySave=copy;try{localStorage.setItem(SAVE,JSON.stringify(copy));memoryDirty=false;saveError=false}catch{memoryDirty=true;saveError=true}}
 function restore(n){state=normalizeSave(n);if(!state)return false;elapsedBase=state.elapsed;if(state.phase==="market"){initStage();showMarket();return true}initStage();show("play");announce("Refugio recuperado");return true}
 let elapsedBase=0;
-function show(id){cancelLesson();clearInput();rhythm.phase="idle";mode=id;document.querySelectorAll(".overlay").forEach(e=>e.hidden=e.id!==id);document.documentElement.classList.toggle("playing",id==="play");$("pause").disabled=!["play","pausePanel"].includes(id);$("pause").textContent=id==="pausePanel"?"REANUDAR":"PAUSA";$("pause").setAttribute("aria-label",id==="pausePanel"?"Reanudar partida":"Pausar partida");acc=0;last=performance.now();$("footStatus").textContent="V0.7.1 · "+(state&&id!=="menu"?chapter().name:"Siete capítulos");syncMusic();if(id==="menu"){const old=readSave();$("continue").disabled=!old;$("menuMap").disabled=!old;$("menuStatus").textContent=saveError?"Guardado no persistente: exporta una copia.":old?("Cap. "+chapter(old.chapter).roman+" · "+chapter(old.chapter).name+(old.phase==="market"?(old.chapter===7?" · Aventura completada":" · Mercado disponible"):" · Refugio guardado")):"";}document.querySelector("#"+id+" .panel")?.scrollTo?.(0,0);}
+function show(id){cancelLesson();clearInput();rhythm.phase="idle";mode=id;document.querySelectorAll(".overlay").forEach(e=>e.hidden=e.id!==id);document.documentElement.classList.toggle("playing",id==="play");$("pause").disabled=!["play","pausePanel"].includes(id);$("pause").textContent=id==="pausePanel"?"REANUDAR":"PAUSA";$("pause").setAttribute("aria-label",id==="pausePanel"?"Reanudar partida":"Pausar partida");$("pause").setAttribute("aria-pressed",String(id==="pausePanel"));if(id==="play"){try{window.scrollTo?.(0,0)}catch{}viewport()}acc=0;last=performance.now();$("footStatus").textContent="V0.7.2 · "+(state&&id!=="menu"?chapter().name:"Siete capítulos");syncMusic();if(id==="menu"){const old=readSave();$("continue").disabled=!old;$("menuMap").disabled=!old;$("menuStatus").textContent=saveError?"Guardado no persistente: exporta una copia.":old?("Cap. "+chapter(old.chapter).roman+" · "+chapter(old.chapter).name+(old.phase==="market"?(old.chapter===7?" · Aventura completada":" · Mercado disponible"):" · Refugio guardado")):"";}document.querySelector("#"+id+" .panel")?.scrollTo?.(0,0);}
 function goMenu(){if(state&&mode!=="menu"&&!workshop)persist();workshop=false;show("menu");}
 function pause(){if(mode==="play"){persist();show("pausePanel")}else if(mode==="pausePanel"){show("play")}}
 function beginNew(padConfirmed=false){if(readSave()&&padConfirmed!==true&&!confirm("¿Empezar una nueva aventura? Sustituirá el guardado de ABYLA. Puedes exportar una copia antes en Archivo."))return;initAudio();state=initialState($("grade").value,$("difficulty").value);elapsedBase=0;worldTime=0;player=null;storyPos=0;storyStep();}
@@ -381,8 +534,8 @@ function populateSummit(prefix,walkers,flyers,shields){
 }
 
 function saveRefuge(x){if(state.checkpoint>=x)return;state.checkpoint=x;player.life=Math.min(DIFF[state.diff].life,Math.max(player.life,DIFF[state.diff].life-(state.upgrades.mantle?0:1)));player.shield=Math.max(player.shield,DIFF[state.diff].shield+state.upgrades.shield);persist();announce("REFUGIO · Progreso guardado");fx("coin")}
-function clearInput(){keyboard.clear();pointers.clear();padHeld.clear();padResetSerial++;Object.keys(input).forEach(k=>input[k]=false);Object.keys(prev).forEach(k=>prev[k]=false);if(player){player.buffer=0;player.coyote=0}document.querySelectorAll(".key").forEach(e=>e.classList.remove("held"));}
-function refreshInput(){for(const k of Object.keys(input)){input[k]=[...keyboard].some(key=>keyMap[key]===k)||[...pointers.values()].includes(k)||padHeld.has(k)}document.querySelectorAll(".key").forEach(e=>e.classList.toggle("held",input[e.dataset.key]));}
+function clearInput(){keyboard.clear();pointers.clear();touchHeld.clear();toolbarTouches.clear();padHeld.clear();padResetSerial++;Object.keys(input).forEach(k=>input[k]=false);Object.keys(prev).forEach(k=>prev[k]=false);if(player){player.buffer=0;player.coyote=0}document.querySelectorAll(".key").forEach(e=>e.classList.remove("held"));}
+function refreshInput(){for(const k of Object.keys(input)){input[k]=[...keyboard].some(key=>keyMap[key]===k)||[...pointers.values()].includes(k)||[...touchHeld.values()].includes(k)||padHeld.has(k)}document.querySelectorAll(".key").forEach(e=>e.classList.toggle("held",input[e.dataset.key]));}
 function beat(){return Math.floor(worldTime/BEAT);}
 function pulseSolid(p){return (!p.requires||state.gates.includes(p.requires))&&(p.kind!=="pulse"||(p.beats?p.beats.includes(beat()%(p.cycle||3)):Math.floor((beat()%4)/2)===p.phase));}
 function syncPlatforms(){let b=beat();for(const p of platforms){const oldX=p.x,oldY=p.y;p.x=p.bx+(p.kind==="swing"?Math.sin(worldTime*1.4+p.bx*.01)*p.amp:0);p.y=p.by+(p.kind==="float"?Math.sin(worldTime*1.65+p.bx*.01)*p.amp:0);
@@ -716,9 +869,152 @@ function onKey(e){if(e.type==="keydown"){
  if(mode==="rhythmPanel"&&rhythm.timed&&(e.key===" "||e.key.toLowerCase()==="x")&&rhythm.phase==="input"){if(!e.repeat)timedTap();e.preventDefault();return;}
  if(mode==="play"&&keyMap[e.key]){e.preventDefault();keyboard.add(e.key);refreshInput();}
  }else if(keyMap[e.key]){keyboard.delete(e.key);refreshInput();if(mode==="play")e.preventDefault();}}
-function viewport(){const v=window.visualViewport;document.documentElement.style.setProperty("--vvh",(v?.height||window.innerHeight)+"px");document.documentElement.style.setProperty("--vvw",(v?.width||window.innerWidth)+"px");}
-function syncFull(){const full=!!document.fullscreenElement||document.documentElement.classList.contains("immersive");$("full").textContent=full?"⛶ SALIR PANTALLA COMPLETA":"⛶ PANTALLA COMPLETA";$("full").setAttribute("aria-pressed",full);viewport();}
-async function toggleFull(){clearInput();const app=$("app");if(document.fullscreenElement){try{await document.exitFullscreen()}catch{}document.documentElement.classList.remove("immersive");syncFull();return;}if(document.documentElement.classList.contains("immersive")){document.documentElement.classList.remove("immersive");syncFull();return;}if(app.requestFullscreen)try{await app.requestFullscreen();if(document.fullscreenElement){syncFull();return;}}catch{}document.documentElement.classList.add("immersive");syncFull();}
+// A Safari-friendly full screen: always use the available CSS viewport first.
+let immersive=false,nativeWasFull=false,fullPending=false;
+const nativeFull=()=>document.fullscreenElement||document.webkitFullscreenElement||document.webkitCurrentFullScreenElement||null;
+function viewport(){
+ const v=window.visualViewport,root=document.documentElement;
+ const touch=!!(window.matchMedia?.("(any-pointer:coarse)")?.matches||navigator.maxTouchPoints>0||"ontouchstart" in window);
+ root.classList.toggle("touch-device",touch);
+ const w=v?.width||window.innerWidth,h=v?.height||window.innerHeight;
+ if(w>0)root.style.setProperty("--vvw",Math.round(w)+"px");
+ if(h>0)root.style.setProperty("--vvh",Math.round(h)+"px");
+}
+function syncFull(){
+ const full=immersive||!!nativeFull(),b=$("full");
+ b.textContent=full?"↙ SALIR PANTALLA COMPLETA":"⛶ PANTALLA COMPLETA";
+ b.setAttribute("aria-label",full?"Salir de pantalla completa":"Pantalla completa");
+ b.setAttribute("aria-pressed",String(full));b.title=full?"Salir de pantalla completa (F)":"Pantalla completa (F)";
+ viewport();
+}
+function setImmersive(on){
+ immersive=!!on;document.documentElement.classList.toggle("immersive",immersive);
+ clearInput();if(immersive){try{window.scrollTo?.(0,0)}catch{}}syncFull();
+}
+function fullscreenChanged(){
+ const native=!!nativeFull();
+ if(native){nativeWasFull=true;if(!immersive)setImmersive(true);}
+ else if(nativeWasFull){nativeWasFull=false;setImmersive(false);}
+ else syncFull();
+ viewport();
+}
+async function toggleFull(){
+ if(fullPending)return;
+ if(immersive||nativeFull()){
+   if(nativeFull()){
+     fullPending=true;
+     try{const exit=document.exitFullscreen||document.webkitExitFullscreen||document.webkitCancelFullScreen;if(exit)await exit.call(document);}
+     catch{}finally{fullPending=false;}
+     if(nativeFull())return;
+     nativeWasFull=false;
+   }
+   setImmersive(false);return;
+ }
+ setImmersive(true);
+ const root=document.documentElement,request=root.requestFullscreen||root.webkitRequestFullscreen||root.webkitRequestFullScreen;
+ if(!request)return; // On iPhone the CSS theatre still fills the visible safe viewport.
+ fullPending=true;
+ try{await request.call(root);if(nativeFull())nativeWasFull=true;}
+ catch{}finally{fullPending=false;}
+}
+const activeGesture={capture:true,passive:false};
+const cancelNative=e=>{if(e.cancelable)e.preventDefault();};
+const controlOf=el=>el?.closest?.(".key[data-key]")?.dataset.key;
+const toolbarOf=el=>el?.closest?.(".toolbar button");
+function reconcileTouches(e){
+ if(!e.touches)return false;
+ const remaining=new Set(Array.from(e.touches,t=>t.identifier));let changed=false;
+ for(const id of touchHeld.keys())if(!remaining.has(id)){touchHeld.delete(id);changed=true;}
+ for(const id of ownedTouches)if(!remaining.has(id)){ownedTouches.delete(id);toolbarTouches.delete(id);}
+ return changed;
+}
+function startTouches(e){
+ let changed=reconcileTouches(e);
+ const fingers=Array.from(e.changedTouches||[]);
+ if(recentToolbarTouch&&fingers.some(t=>toolbarOf(t.target||e.target)===recentToolbarTouch.button))recentToolbarTouch=null;
+ if(mode!=="play"){
+   // An interrupted arcade gesture must not click a newly opened menu.
+   if(ownedTouches.size){for(const t of fingers)ownedTouches.add(t.identifier);cancelNative(e);}
+   else if(immersive&&(e.touches?.length||0)>1){for(const t of Array.from(e.touches))ownedTouches.add(t.identifier);cancelNative(e);}
+   if(changed)refreshInput();return;
+ }
+ // Capture the FIRST touch, not only touchmove: this stops Safari from
+ // starting a pinch, drag, double-tap zoom or callout between two controls.
+ cancelNative(e);let needsAudio=false;
+ for(const t of fingers){
+   const el=t.target||e.target,k=controlOf(el),id=t.identifier;
+   ownedTouches.add(id);
+   if(k&&Object.hasOwn(input,k)){touchHeld.set(id,k);changed=true;needsAudio=true;}
+   else{
+     const b=toolbarOf(el);
+     if(b&&!b.disabled)toolbarTouches.set(id,{b,x:t.clientX,y:t.clientY,cancelled:false});
+   }
+ }
+ if(needsAudio)initAudio();if(changed)refreshInput();
+}
+function moveTouches(e){
+ if(mode==="play"||ownedTouches.size)cancelNative(e);
+ else if(immersive&&(e.touches?.length||0)>1)cancelNative(e);
+ for(const t of Array.from(e.changedTouches||[])){
+   const pending=toolbarTouches.get(t.identifier);
+   if(pending&&Math.hypot((t.clientX??0)-(pending.x??0),(t.clientY??0)-(pending.y??0))>18)pending.cancelled=true;
+ }
+}
+function endTouches(e){
+ let changed=false,consumed=false,tool=null;
+ for(const t of Array.from(e.changedTouches||[])){
+   const id=t.identifier,pending=toolbarTouches.get(id);
+   if(ownedTouches.delete(id))consumed=true;
+   if(touchHeld.delete(id))changed=true;
+   if(pending){
+     toolbarTouches.delete(id);
+     const moved=Math.hypot((t.clientX??0)-(pending.x??0),(t.clientY??0)-(pending.y??0))>18;
+     if(e.type!=="touchcancel"&&!pending.cancelled&&!moved&&mode==="play"&&!pending.b.disabled&&!tool)tool=pending.b;
+   }
+ }
+ if(reconcileTouches(e))changed=true;
+ if(mode==="play"||consumed||changed||ownedTouches.size)cancelNative(e);
+ if(changed)refreshInput();
+ // Invoke a utility button on finger-up within the real touch gesture.
+ // A second finger can remain on movement/jump; no synthetic second click.
+ if(tool){recentToolbarTouch={button:tool,at:performance.now()};tool.click();}
+}
+const nativeTouchEvents=("ontouchstart" in window)||(typeof window.TouchEvent==="function"&&navigator.maxTouchPoints>0);
+function bindArcadeInput(){
+ document.addEventListener("touchstart",startTouches,activeGesture);
+ document.addEventListener("touchmove",moveTouches,activeGesture);
+ document.addEventListener("touchend",endTouches,activeGesture);
+ document.addEventListener("touchcancel",endTouches,activeGesture);
+ // Some Safari releases can still issue a delayed compatibility click.
+ // Ignore only a trusted follow-up on the same utility button; keyboard/pad
+ // and the deliberate .click() dispatched above remain untouched.
+ document.addEventListener("click",e=>{
+   const last=recentToolbarTouch;
+   if(last&&e.isTrusted&&e.detail>0&&toolbarOf(e.target)===last.button&&performance.now()-last.at<320&&e.sourceCapabilities?.firesTouchEvents!==false){
+     cancelNative(e);e.stopImmediatePropagation();
+   }
+ },activeGesture);
+ for(const type of ["gesturestart","gesturechange","gestureend","touchforcechange"]){
+   document.addEventListener(type,e=>{if(mode==="play"||immersive||ownedTouches.size)cancelNative(e);},activeGesture);
+ }
+ document.addEventListener("dblclick",e=>{if(mode==="play"||immersive||ownedTouches.size)cancelNative(e);},activeGesture);
+ for(const type of ["contextmenu","selectstart","dragstart"]){
+   document.addEventListener(type,e=>{if(mode==="play"||ownedTouches.size)cancelNative(e);},activeGesture);
+ }
+ // Independent mouse/stylus (and pointer-only touch devices). Native touch is
+ // registered only by its finger ID, never twice via synthesized pointers.
+ document.querySelectorAll(".key").forEach(el=>{
+   el.addEventListener("pointerdown",e=>{
+     if(mode!=="play"||(e.pointerType==="touch"&&nativeTouchEvents)||(e.button!==undefined&&e.button!==0))return;
+     cancelNative(e);initAudio();pointers.set(e.pointerId,el.dataset.key);refreshInput();
+     try{el.setPointerCapture(e.pointerId)}catch{}
+   });
+   el.addEventListener("lostpointercapture",e=>{if(pointers.delete(e.pointerId))refreshInput();});
+ });
+ for(const type of ["pointerup","pointercancel"]){
+   document.addEventListener(type,e=>{if(pointers.delete(e.pointerId)){refreshInput();cancelNative(e);}},activeGesture);
+ }
+}
 function bind(){const on=(id,fn)=>$(id).addEventListener("click",fn);
  on("start",beginNew);on("continue",()=>{const n=readSave();if(n){initAudio();$("grade").value=n.grade;$("difficulty").value=n.diff;restore(n)}});on("storyNext",()=>{storyPos++;if(storyPos>=STORY.length)startStage();else storyStep()});on("skipStory",startStage);on("pause",pause);on("resume",pause);on("pauseMenu",goMenu);on("deadMenu",goMenu);on("retry",retry);on("marketMenu",goMenu);on("replay",replay);on("nextChapter",()=>newChapter(state.chapter+1));on("menuMap",()=>showMap("menu"));on("pauseMap",()=>showMap("pausePanel"));on("marketMap",()=>showMap("marketPanel"));on("mapBack",closeMap);on("mapMarket",returnToMarket);on("workshopForm",()=>openForm({kind:"practice",id:"taller-forma"},"form"));on("workshopContrast",()=>openForm({kind:"practice",id:"taller-contraste"},"contrast"));on("formListen",listenForm);on("formHint",showFormHint);on("formBack",()=>show("workshopPanel"));on("formNext",()=>{$("formNext").dataset.ok==="true"?completeChallenge():openForm(context,formCurrent.kind)});on("endingMenu",goMenu);on("endingMap",()=>showMap("endingPanel"));on("endingReplay",replay);on("endingReport",()=>showReport("endingPanel"));on("workshopIntervals",()=>openHarmony({kind:"practice",id:"taller-intervalos"},"interval"));on("workshopChords",()=>openHarmony({kind:"practice",id:"taller-armonia"},"chord"));on("harmonyListen",()=>listenHarmony(false));on("harmonyArpeggio",()=>listenHarmony(true));on("harmonyHint",harmonyHint);on("harmonyBack",()=>show("workshopPanel"));on("harmonyNext",()=>{$("harmonyNext").dataset.ok==="true"?completeChallenge():openHarmony(context,harmonyCurrent.kind)});on("workshopTimbre",()=>openTimbre({kind:"practice",id:"taller-timbre"}));on("timbreListen",()=>listenTimbre(timbreCurrent.ref));on("timbreHint",showTimbreHint);on("timbreBack",()=>show("workshopPanel"));on("timbreNext",()=>{$("timbreNext").dataset.ok==="true"?completeChallenge():openTimbre(context)});for(let i=0;i<3;i++){on("timbrePlay"+i,()=>listenTimbre(timbreCurrent.options[i]));on("timbreChoose"+i,()=>answerTimbre(i))}on("workshopTexture",()=>openTexture({kind:"practice",id:"taller-texturas"}));on("textureBack",()=>show("workshopPanel"));on("textureListen",playTexture);on("textureHint",()=>{if(!textureLocked){textureHinted=true;$("textureStatus").textContent="Pista: "+textureCurrent.hint}});on("textureNext",()=>{if($("textureNext").dataset.ok==="true")completeChallenge();else openTexture(context)});on("chapterBegin",startStage);on("quizBack",()=>show("workshopPanel"));on("rhythmBack",()=>show("workshopPanel"));
  on("guide",()=>{overlayBack="menu";show("guidePanel")});on("pauseGuide",()=>{overlayBack="pausePanel";show("guidePanel")});on("backGuide",()=>show(overlayBack));on("options",()=>{overlayBack="menu";show("settingsPanel")});on("pauseOptions",()=>{overlayBack="pausePanel";show("settingsPanel")});on("backSettings",()=>show(overlayBack));
@@ -728,13 +1024,15 @@ function bind(){const on=(id,fn)=>$(id).addEventListener("click",fn);
  on("practice",()=>{workshop=true;show("workshopPanel")});on("workshopBack",()=>{workshop=false;show("menu")});on("workshopQuiz",()=>openQuiz({kind:"practice",id:"taller"}));on("workshopRhythm",()=>openRhythm({kind:"practice",id:"taller"}));
  on("archive",()=>{backupPending=null;$("applyBackup").hidden=true;$("backupStatus").textContent="";$("importBackup").value="";show("archivePanel")});on("backArchive",()=>show("menu"));on("exportBackup",()=>{$("backupStatus").textContent=download("ABYLA_Copia_de_seguridad.json",JSON.stringify(backupPayload(),null,2),"application/json")?"Copia preparada.":"No se pudo preparar la descarga."});$("importBackup").onchange=e=>loadBackup(e.target.files?.[0]);on("applyBackup",applyBackup);
  on("pauseReport",()=>showReport("pausePanel"));on("marketReport",()=>showReport("marketPanel"));on("backReport",()=>reportBack==="marketPanel"||reportBack==="endingPanel"?showMarket():show(reportBack));on("exportReport",()=>download("ABYLA_Informe_musical.json",JSON.stringify(snapshotReport(),null,2),"application/json"));on("exportCSV",()=>{const ev=snapshotReport().events,cols=["id","type","topic","ok","help","answer","chapter","stage","offset"];download("ABYLA_Detalle_musical.csv","\ufeff"+[cols.map(csvCell).join(";"),...ev.map(e=>cols.map(k=>csvCell(e[k])).join(";"))].join("\r\n"),"text/csv;charset=utf-8")});
- document.querySelectorAll(".key").forEach(el=>{el.addEventListener("pointerdown",e=>{if(mode!=="play")return;e.preventDefault();initAudio();pointers.set(e.pointerId,el.dataset.key);try{el.setPointerCapture(e.pointerId)}catch{}refreshInput()});for(const name of ["pointerup","pointercancel","lostpointercapture"])el.addEventListener(name,e=>{if(pointers.has(e.pointerId)){pointers.delete(e.pointerId);refreshInput();e.preventDefault()}})});
+ bindArcadeInput();
  for(const type of ["keydown","keyup"])window.addEventListener(type,onKey,{passive:false});
- for(const type of ["pointerup","pointercancel"])window.addEventListener(type,e=>{if(pointers.has(e.pointerId)){pointers.delete(e.pointerId);refreshInput()}});
- document.addEventListener("touchmove",e=>{if(mode==="play")e.preventDefault()},{passive:false});for(const t of ["gesturestart","gesturechange","gestureend"])document.addEventListener(t,e=>{if(mode==="play")e.preventDefault()},{passive:false});
- document.addEventListener("dblclick",e=>{if(mode==="play")e.preventDefault()},{passive:false});window.addEventListener("blur",()=>{clearInput();if(mode==="play")pause()});window.addEventListener("pagehide",()=>{if(state&&!workshop)persist();clearInput()});
+ window.addEventListener("blur",()=>{clearInput();if(mode==="play")pause()});window.addEventListener("pagehide",()=>{if(state&&!workshop)persist();clearInput()});
  document.addEventListener("visibilitychange",()=>{if(document.hidden){if(mode==="play")pause();else if(mode==="rhythmPanel"){cancelLesson();if(!rhythm.done)rhythmMode(rhythm.timed)}else if(mode==="texturePanel"||mode==="timbrePanel"||mode==="harmonyPanel"||mode==="formPanel")cancelLesson();clearInput();syncMusic()}else{last=performance.now();syncMusic()}});
- window.addEventListener("resize",viewport);window.visualViewport?.addEventListener("resize",viewport);window.addEventListener("orientationchange",()=>{clearInput();viewport()});document.addEventListener("fullscreenchange",syncFull);
+ window.addEventListener("resize",viewport);window.visualViewport?.addEventListener("resize",viewport);
+ window.addEventListener("orientationchange",()=>{clearInput();viewport()});
+ window.addEventListener("pageshow",viewport);
+ document.addEventListener("fullscreenchange",fullscreenChanged);
+ document.addEventListener("webkitfullscreenchange",fullscreenChanged);
 }
 // ABYLA — 32-bit presentation layer. World coordinates and collision logic stay 640 × 360.
 const RENDER_SCALE=2;
@@ -930,7 +1228,7 @@ const gamepadSupport=(()=>{
   if(confirmBox)return;
   const box=document.createElement('div');box.className='pad-confirm';box.setAttribute('role','dialog');box.setAttribute('aria-modal','true');box.setAttribute('aria-label','Nueva aventura');
   box.innerHTML='<div class="panel"><h2>¿Empezar una nueva aventura?</h2><p>Sustituirá el guardado de ABYLA. Puedes exportar una copia antes en Archivo.</p><button type="button" class="primary" data-pad-cancel>CANCELAR</button> <button type="button" data-pad-new>EMPEZAR NUEVA AVENTURA</button></div>';
-  (document.fullscreenElement||document.body).appendChild(box);confirmBox=box;box.querySelector('[data-pad-cancel]').onclick=closeConfirm;
+  ((nativeFull()&&nativeFull()!==document.documentElement)?nativeFull():document.body).appendChild(box);confirmBox=box;box.querySelector('[data-pad-cancel]').onclick=closeConfirm;
   box.querySelector('[data-pad-new]').onclick=()=>{closeConfirm();beginNew(true);};
   unselect();ensure(box,options(box));
  }
@@ -1014,6 +1312,6 @@ const gamepadSupport=(()=>{
  return {poll};
 })();
 
-readPrefs();bind();updatePrefs();viewport();show("menu");requestAnimationFrame(loop);
+readPrefs();bind();updatePrefs();syncFull();show("menu");requestAnimationFrame(loop);
 
 </script></body></html>
